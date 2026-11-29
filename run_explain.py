@@ -131,7 +131,7 @@ def main():
 
     print(f"Loaded {model_name} trained on {dataset}")
 
-    explainer_names = ['random', 'greedy', 'ga', 'beam', 'gradient'] if args.all_explainers else [cfg.explainer.name]
+    explainer_names = ['random', 'greedy', 'ga', 'beam', 'gradient', 'heuristic'] if args.all_explainers else [cfg.explainer.name]
 
     results_dir = ensure_dir(cfg.evaluation.results_dir)
 
@@ -201,10 +201,11 @@ def main():
                 'metrics': metrics,
                 'per_user': [
                     {
-                        **{k: v for k, v in r.items() if k != 'cf_seq'},
-                        'target_rec': r.get('target_rec'),
+                        **r,
+                        'original_seq': run_results['original_seqs'][i],
+                        'cf_seq': run_results['cf_seqs'][i],
                     }
-                    for r in run_results['per_user_results']
+                    for i, r in enumerate(run_results['per_user_results'])
                 ],
             }
             save_json(save_path, save_data)
@@ -221,6 +222,7 @@ def main():
             'ga': 'ga',
             'beam': 'no-grad beam',
             'gradient': 'grad-beam',
+            'heuristic': 'baseline_heuristic',
         }
         print(f"\n{'='*60}")
         print(f"Comparison: {model_name} on {dataset}")
