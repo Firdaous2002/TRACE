@@ -3,10 +3,10 @@
     "queries": 97.36,
     "hamming_mean": 3.35,
     "hamming_std": 1.3332291625973385,
-    "delta_nll": 0.744899970293045,
+    "delta_nll": 0.7449021100997925,
     "validity_rate": 0.08,
     "validity": 0.08,
-    "time_seconds": 67.96333575248718
+    "time_seconds": 100.91605186462402
   },
   "per_user": [
     {
@@ -308,8 +308,8 @@
           945,
           409,
           1011,
-          1042,
           747,
+          1042,
           977,
           943,
           105,
@@ -1111,8 +1111,8 @@
           378,
           437,
           994,
-          436,
           761,
+          436,
           577,
           1152,
           658,
@@ -2639,8 +2639,8 @@
           357,
           300,
           244,
-          351,
           853,
+          351,
           259,
           848,
           333
@@ -3608,8 +3608,8 @@
           1052,
           913,
           200,
-          557,
           355,
+          557,
           447,
           636,
           53,
@@ -3899,8 +3899,8 @@
           193,
           196,
           199,
-          727,
           152,
+          727,
           685,
           429,
           83,
@@ -4315,8 +4315,8 @@
           325,
           856,
           332,
-          320,
           338,
+          320,
           265,
           260,
           861,
@@ -6523,8 +6523,8 @@
           580,
           212,
           441,
-          643,
           197,
+          643,
           427,
           507,
           199
@@ -7321,11 +7321,11 @@
       "valid": false,
       "edit_distance": 5,
       "queries_used": 100,
-      "target_rec": 4,
+      "target_rec": 783,
       "rank_constraint": {
         "kind": "bring_in",
         "top_k": 1,
-        "target_item": 4,
+        "target_item": 783,
         "rank_min": 2,
         "rank_max": 50,
         "forbidden_items": [
@@ -7377,15 +7377,15 @@
           40,
           400,
           759,
-          783,
-          4
+          4,
+          783
         ]
       },
       "user_id": 830,
       "original_rec": 154,
       "constraint_kind": "bring_in",
       "constraint_top_k": 1,
-      "constraint_item": 4
+      "constraint_item": 783
     },
     {
       "method": "lxr",
@@ -8144,11 +8144,11 @@
       "valid": false,
       "edit_distance": 5,
       "queries_used": 100,
-      "target_rec": 280,
+      "target_rec": 839,
       "rank_constraint": {
         "kind": "bring_in",
         "top_k": 1,
-        "target_item": 280,
+        "target_item": 839,
         "rank_min": 2,
         "rank_max": 50,
         "forbidden_items": [
@@ -8192,15 +8192,15 @@
           733,
           898,
           469,
-          839,
-          280
+          280,
+          839
         ]
       },
       "user_id": 395,
       "original_rec": 404,
       "constraint_kind": "bring_in",
       "constraint_top_k": 1,
-      "constraint_item": 280
+      "constraint_item": 839
     },
     {
       "method": "lxr",
@@ -8627,8 +8627,8 @@
           7,
           202,
           207,
-          198,
           648,
+          198,
           132,
           179,
           181,
@@ -9168,8 +9168,8 @@
           303,
           332,
           745,
-          674,
           309,
+          674,
           742
         ]
       },
@@ -10878,11 +10878,11 @@
       "valid": false,
       "edit_distance": 5,
       "queries_used": 100,
-      "target_rec": 342,
+      "target_rec": 918,
       "rank_constraint": {
         "kind": "bring_in",
         "top_k": 1,
-        "target_item": 342,
+        "target_item": 918,
         "rank_min": 2,
         "rank_max": 50,
         "forbidden_items": [
@@ -10904,14 +10904,14 @@
           354,
           537,
           850,
-          342
+          918
         ]
       },
       "user_id": 129,
       "original_rec": 321,
       "constraint_kind": "bring_in",
       "constraint_top_k": 1,
-      "constraint_item": 342
+      "constraint_item": 918
     },
     {
       "method": "lxr",
@@ -10978,8 +10978,8 @@
         "forbidden_items": [
           356,
           598,
-          98,
           79,
+          98,
           12,
           133,
           56,
@@ -11182,8 +11182,8 @@
           1056,
           945,
           918,
-          1260,
           1021,
+          1260,
           955,
           1264,
           716,
@@ -11225,8 +11225,8 @@
           449,
           66,
           383,
-          401,
           684,
+          401,
           1327,
           557,
           218,
@@ -11603,8 +11603,8 @@
           426,
           449,
           496,
-          210,
           150,
+          210,
           64,
           50
         ]
@@ -13980,11 +13980,11 @@
       "valid": false,
       "edit_distance": 5,
       "queries_used": 100,
-      "target_rec": 1026,
+      "target_rec": 323,
       "rank_constraint": {
         "kind": "bring_in",
         "top_k": 1,
-        "target_item": 1026,
+        "target_item": 323,
         "rank_min": 2,
         "rank_max": 50,
         "forbidden_items": [
@@ -14032,15 +14032,15 @@
           880,
           860,
           870,
-          323,
-          1026
+          1026,
+          323
         ]
       },
       "user_id": 112,
       "original_rec": 270,
       "constraint_kind": "bring_in",
       "constraint_top_k": 1,
-      "constraint_item": 1026
+      "constraint_item": 323
     },
     {
       "method": "lxr",
@@ -14837,8 +14837,8 @@
           730,
           51,
           826,
-          738,
           564,
+          738,
           392,
           161,
           801,
@@ -17603,8 +17603,8 @@
           723,
           189,
           150,
-          426,
           427,
+          426,
           87,
           179,
           509,
@@ -18412,8 +18412,8 @@
           7,
           752,
           272,
-          224,
           470,
+          224,
           279,
           277,
           982,
@@ -18558,8 +18558,8 @@
           422,
           192,
           521,
-          89,
           50,
+          89,
           586,
           356,
           97,
@@ -19057,8 +19057,8 @@
           61,
           527,
           422,
-          189,
           83,
+          189,
           510,
           529,
           177,
@@ -19165,8 +19165,8 @@
           871,
           855,
           1321,
-          1026,
           1083,
+          1026,
           876,
           865,
           309,
@@ -20982,8 +20982,8 @@
           832,
           579,
           39,
-          430,
           676,
+          430,
           79,
           588,
           647,
@@ -22066,8 +22066,8 @@
           285,
           150,
           403,
-          287,
           874,
+          287,
           871,
           314,
           270,
@@ -23010,11 +23010,11 @@
       "valid": false,
       "edit_distance": 5,
       "queries_used": 100,
-      "target_rec": 172,
+      "target_rec": 134,
       "rank_constraint": {
         "kind": "bring_in",
         "top_k": 1,
-        "target_item": 172,
+        "target_item": 134,
         "rank_min": 2,
         "rank_max": 50,
         "forbidden_items": [
@@ -23046,15 +23046,15 @@
           476,
           513,
           136,
-          134,
-          172
+          172,
+          134
         ]
       },
       "user_id": 360,
       "original_rec": 89,
       "constraint_kind": "bring_in",
       "constraint_top_k": 1,
-      "constraint_item": 172
+      "constraint_item": 134
     },
     {
       "method": "lxr",

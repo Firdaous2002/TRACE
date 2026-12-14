@@ -1,12 +1,12 @@
 {
   "metrics": {
-    "queries": 93.84,
-    "hamming_mean": 2.8904109589041096,
-    "hamming_std": 1.340227376288768,
-    "delta_nll": 0.6645665887283952,
-    "validity_rate": 0.146,
-    "validity": 0.146,
-    "time_seconds": 72.60133790969849
+    "queries": 93.76,
+    "hamming_mean": 2.891891891891892,
+    "hamming_std": 1.3312011195702431,
+    "delta_nll": 0.674241658803579,
+    "validity_rate": 0.148,
+    "validity": 0.148,
+    "time_seconds": 97.76116275787354
   },
   "per_user": [
     {
@@ -11395,9 +11395,9 @@
     },
     {
       "method": "lxr",
-      "valid": false,
-      "edit_distance": 5,
-      "queries_used": 100,
+      "valid": true,
+      "edit_distance": 4,
+      "queries_used": 80,
       "target_rec": 326,
       "rank_constraint": {
         "kind": "bring_in",
@@ -11424,7 +11424,8 @@
       "original_rec": 739,
       "constraint_kind": "bring_in",
       "constraint_top_k": 1,
-      "constraint_item": 326
+      "constraint_item": 326,
+      "hides_competitor": false
     },
     {
       "method": "lxr",
@@ -22369,8 +22370,8 @@
     {
       "method": "lxr",
       "valid": true,
-      "edit_distance": 4,
-      "queries_used": 80,
+      "edit_distance": 3,
+      "queries_used": 60,
       "target_rec": 994,
       "rank_constraint": {
         "kind": "bring_in",

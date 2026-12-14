@@ -1,12 +1,12 @@
 {
   "metrics": {
-    "queries": 84.04,
-    "hamming_mean": 2.4423076923076925,
-    "hamming_std": 1.1834347263281106,
-    "delta_nll": 1.6773421535125146,
+    "queries": 84.08,
+    "hamming_mean": 2.451923076923077,
+    "hamming_std": 1.1838643348431481,
+    "delta_nll": 1.6804585135900056,
     "validity_rate": 0.208,
     "validity": 0.208,
-    "time_seconds": 51.00621151924133
+    "time_seconds": 89.99967122077942
   },
   "per_user": [
     {
@@ -22406,8 +22406,8 @@
     {
       "method": "lxr",
       "valid": true,
-      "edit_distance": 2,
-      "queries_used": 40,
+      "edit_distance": 3,
+      "queries_used": 60,
       "target_rec": 7103,
       "rank_constraint": {
         "kind": "bring_in",

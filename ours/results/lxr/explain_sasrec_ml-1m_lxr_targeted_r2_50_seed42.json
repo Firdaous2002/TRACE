@@ -1,12 +1,12 @@
 {
   "metrics": {
     "queries": 96.96,
-    "hamming_mean": 2.888888888888889,
-    "hamming_std": 1.4865653511399612,
-    "delta_nll": 0.6054214702712165,
-    "validity_rate": 0.072,
-    "validity": 0.072,
-    "time_seconds": 73.04026746749878
+    "hamming_mean": 2.945945945945946,
+    "hamming_std": 1.5057717056415265,
+    "delta_nll": 0.6151870843526479,
+    "validity_rate": 0.074,
+    "validity": 0.074,
+    "time_seconds": 99.07403349876404
   },
   "per_user": [
     {
@@ -16096,7 +16096,7 @@
     },
     {
       "method": "lxr",
-      "valid": false,
+      "valid": true,
       "edit_distance": 5,
       "queries_used": 100,
       "target_rec": 2583,
@@ -16126,7 +16126,8 @@
       "original_rec": 2575,
       "constraint_kind": "bring_in",
       "constraint_top_k": 1,
-      "constraint_item": 2583
+      "constraint_item": 2583,
+      "hides_competitor": false
     },
     {
       "method": "lxr",
