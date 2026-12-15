@@ -37,7 +37,7 @@ for model in "${models[@]}"; do
             explainer.query_budget=10000 \
             explainer.forbid_constraint_items=true \
             evaluation.n_users=500 \
-            evaluation.n_seeds=1 \
+            evaluation.n_seeds=3 \
             seed=42 \
             targeted.top_k=1
     done
