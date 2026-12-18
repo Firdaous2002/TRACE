@@ -1,19 +1,19 @@
 {
   "metrics": {
-    "queries": 95.28,
-    "hamming_mean": 2.814814814814815,
-    "hamming_std": 1.4916318937483162,
-    "delta_nll": 0.7726799558710169,
-    "validity_rate": 0.108,
-    "validity": 0.108,
-    "time_seconds": 105.22300052642822
+    "queries": 58.2,
+    "hamming_mean": 3.3333333333333335,
+    "hamming_std": 1.398411797560202,
+    "delta_nll": 0.3812337981330024,
+    "validity_rate": 0.09,
+    "validity": 0.09,
+    "time_seconds": 62.6134135723114
   },
   "per_user": [
     {
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": 652,
       "rank_constraint": {
         "kind": "bring_in",
@@ -51,8 +51,8 @@
     },
     {
       "method": "lxr",
-      "valid": true,
-      "edit_distance": 3,
+      "valid": false,
+      "edit_distance": 5,
       "queries_used": 60,
       "target_rec": 2099,
       "rank_constraint": {
@@ -86,14 +86,13 @@
       "original_rec": 100,
       "constraint_kind": "bring_in",
       "constraint_top_k": 1,
-      "constraint_item": 2099,
-      "hides_competitor": false
+      "constraint_item": 2099
     },
     {
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": 782,
       "rank_constraint": {
         "kind": "bring_in",
@@ -150,7 +149,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": 1033,
       "rank_constraint": {
         "kind": "bring_in",
@@ -191,8 +190,8 @@
     {
       "method": "lxr",
       "valid": true,
-      "edit_distance": 1,
-      "queries_used": 20,
+      "edit_distance": 2,
+      "queries_used": 24,
       "target_rec": 2855,
       "rank_constraint": {
         "kind": "bring_in",
@@ -217,7 +216,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": 3364,
       "rank_constraint": {
         "kind": "bring_in",
@@ -262,7 +261,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": 2724,
       "rank_constraint": {
         "kind": "bring_in",
@@ -313,7 +312,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": 496,
       "rank_constraint": {
         "kind": "bring_in",
@@ -355,7 +354,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": 2405,
       "rank_constraint": {
         "kind": "bring_in",
@@ -378,9 +377,9 @@
     },
     {
       "method": "lxr",
-      "valid": true,
-      "edit_distance": 1,
-      "queries_used": 20,
+      "valid": false,
+      "edit_distance": 5,
+      "queries_used": 60,
       "target_rec": 3364,
       "rank_constraint": {
         "kind": "bring_in",
@@ -404,14 +403,13 @@
       "original_rec": 1280,
       "constraint_kind": "bring_in",
       "constraint_top_k": 1,
-      "constraint_item": 3364,
-      "hides_competitor": false
+      "constraint_item": 3364
     },
     {
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": 3181,
       "rank_constraint": {
         "kind": "bring_in",
@@ -475,7 +473,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": 1944,
       "rank_constraint": {
         "kind": "bring_in",
@@ -523,7 +521,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": 11,
       "rank_constraint": {
         "kind": "bring_in",
@@ -565,7 +563,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": 1624,
       "rank_constraint": {
         "kind": "bring_in",
@@ -605,7 +603,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": 2424,
       "rank_constraint": {
         "kind": "bring_in",
@@ -676,7 +674,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": 1015,
       "rank_constraint": {
         "kind": "bring_in",
@@ -719,7 +717,7 @@
       "method": "lxr",
       "valid": true,
       "edit_distance": 1,
-      "queries_used": 20,
+      "queries_used": 12,
       "target_rec": 1585,
       "rank_constraint": {
         "kind": "bring_in",
@@ -748,7 +746,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": 3271,
       "rank_constraint": {
         "kind": "bring_in",
@@ -793,7 +791,7 @@
       "method": "lxr",
       "valid": true,
       "edit_distance": 2,
-      "queries_used": 40,
+      "queries_used": 24,
       "target_rec": 1932,
       "rank_constraint": {
         "kind": "bring_in",
@@ -819,7 +817,7 @@
       "method": "lxr",
       "valid": true,
       "edit_distance": 3,
-      "queries_used": 60,
+      "queries_used": 36,
       "target_rec": 876,
       "rank_constraint": {
         "kind": "bring_in",
@@ -890,7 +888,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": 1034,
       "rank_constraint": {
         "kind": "bring_in",
@@ -926,7 +924,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": 3190,
       "rank_constraint": {
         "kind": "bring_in",
@@ -983,7 +981,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": 3302,
       "rank_constraint": {
         "kind": "bring_in",
@@ -1013,7 +1011,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": 805,
       "rank_constraint": {
         "kind": "bring_in",
@@ -1062,7 +1060,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": 1022,
       "rank_constraint": {
         "kind": "bring_in",
@@ -1106,7 +1104,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": 753,
       "rank_constraint": {
         "kind": "bring_in",
@@ -1152,7 +1150,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": 3337,
       "rank_constraint": {
         "kind": "bring_in",
@@ -1211,7 +1209,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": 2335,
       "rank_constraint": {
         "kind": "bring_in",
@@ -1262,7 +1260,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": 615,
       "rank_constraint": {
         "kind": "bring_in",
@@ -1303,7 +1301,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": 2993,
       "rank_constraint": {
         "kind": "bring_in",
@@ -1333,7 +1331,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": 1815,
       "rank_constraint": {
         "kind": "bring_in",
@@ -1387,7 +1385,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": 3352,
       "rank_constraint": {
         "kind": "bring_in",
@@ -1432,7 +1430,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": 1593,
       "rank_constraint": {
         "kind": "bring_in",
@@ -1487,7 +1485,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": 1749,
       "rank_constraint": {
         "kind": "bring_in",
@@ -1521,7 +1519,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": 107,
       "rank_constraint": {
         "kind": "bring_in",
@@ -1550,7 +1548,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": 3212,
       "rank_constraint": {
         "kind": "bring_in",
@@ -1599,9 +1597,9 @@
     },
     {
       "method": "lxr",
-      "valid": true,
-      "edit_distance": 4,
-      "queries_used": 80,
+      "valid": false,
+      "edit_distance": 5,
+      "queries_used": 60,
       "target_rec": 484,
       "rank_constraint": {
         "kind": "bring_in",
@@ -1645,14 +1643,13 @@
       "original_rec": 1330,
       "constraint_kind": "bring_in",
       "constraint_top_k": 1,
-      "constraint_item": 484,
-      "hides_competitor": false
+      "constraint_item": 484
     },
     {
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": 1623,
       "rank_constraint": {
         "kind": "bring_in",
@@ -1702,7 +1699,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": 484,
       "rank_constraint": {
         "kind": "bring_in",
@@ -1755,7 +1752,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": 2515,
       "rank_constraint": {
         "kind": "bring_in",
@@ -1789,7 +1786,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": 1353,
       "rank_constraint": {
         "kind": "bring_in",
@@ -1826,7 +1823,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": 2926,
       "rank_constraint": {
         "kind": "bring_in",
@@ -1891,7 +1888,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": 1808,
       "rank_constraint": {
         "kind": "bring_in",
@@ -1952,7 +1949,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": 2412,
       "rank_constraint": {
         "kind": "bring_in",
@@ -2019,9 +2016,9 @@
     },
     {
       "method": "lxr",
-      "valid": true,
+      "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": 705,
       "rank_constraint": {
         "kind": "bring_in",
@@ -2055,14 +2052,13 @@
       "original_rec": 1567,
       "constraint_kind": "bring_in",
       "constraint_top_k": 1,
-      "constraint_item": 705,
-      "hides_competitor": false
+      "constraint_item": 705
     },
     {
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": 1020,
       "rank_constraint": {
         "kind": "bring_in",
@@ -2101,7 +2097,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": 1334,
       "rank_constraint": {
         "kind": "bring_in",
@@ -2155,7 +2151,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": 3264,
       "rank_constraint": {
         "kind": "bring_in",
@@ -2218,7 +2214,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": 2999,
       "rank_constraint": {
         "kind": "bring_in",
@@ -2266,8 +2262,8 @@
     {
       "method": "lxr",
       "valid": true,
-      "edit_distance": 3,
-      "queries_used": 60,
+      "edit_distance": 2,
+      "queries_used": 24,
       "target_rec": 2286,
       "rank_constraint": {
         "kind": "bring_in",
@@ -2297,7 +2293,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": 165,
       "rank_constraint": {
         "kind": "bring_in",
@@ -2340,7 +2336,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": 1735,
       "rank_constraint": {
         "kind": "bring_in",
@@ -2383,7 +2379,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": 272,
       "rank_constraint": {
         "kind": "bring_in",
@@ -2424,7 +2420,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": 1533,
       "rank_constraint": {
         "kind": "bring_in",
@@ -2453,7 +2449,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": 1022,
       "rank_constraint": {
         "kind": "bring_in",
@@ -2515,7 +2511,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": 1204,
       "rank_constraint": {
         "kind": "bring_in",
@@ -2570,7 +2566,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": 433,
       "rank_constraint": {
         "kind": "bring_in",
@@ -2625,7 +2621,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": 3364,
       "rank_constraint": {
         "kind": "bring_in",
@@ -2691,9 +2687,9 @@
     },
     {
       "method": "lxr",
-      "valid": false,
-      "edit_distance": 5,
-      "queries_used": 100,
+      "valid": true,
+      "edit_distance": 4,
+      "queries_used": 48,
       "target_rec": 2951,
       "rank_constraint": {
         "kind": "bring_in",
@@ -2738,13 +2734,14 @@
       "original_rec": 1951,
       "constraint_kind": "bring_in",
       "constraint_top_k": 1,
-      "constraint_item": 2951
+      "constraint_item": 2951,
+      "hides_competitor": false
     },
     {
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": 1191,
       "rank_constraint": {
         "kind": "bring_in",
@@ -2815,7 +2812,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": 2668,
       "rank_constraint": {
         "kind": "bring_in",
@@ -2873,7 +2870,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": 562,
       "rank_constraint": {
         "kind": "bring_in",
@@ -2926,7 +2923,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": 3067,
       "rank_constraint": {
         "kind": "bring_in",
@@ -2995,7 +2992,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": 2745,
       "rank_constraint": {
         "kind": "bring_in",
@@ -3034,7 +3031,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": 1548,
       "rank_constraint": {
         "kind": "bring_in",
@@ -3099,7 +3096,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": 180,
       "rank_constraint": {
         "kind": "bring_in",
@@ -3146,7 +3143,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": 2459,
       "rank_constraint": {
         "kind": "bring_in",
@@ -3194,7 +3191,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": 2944,
       "rank_constraint": {
         "kind": "bring_in",
@@ -3219,7 +3216,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": 2604,
       "rank_constraint": {
         "kind": "bring_in",
@@ -3243,7 +3240,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": 1098,
       "rank_constraint": {
         "kind": "bring_in",
@@ -3306,7 +3303,7 @@
       "method": "lxr",
       "valid": true,
       "edit_distance": 3,
-      "queries_used": 60,
+      "queries_used": 36,
       "target_rec": 1588,
       "rank_constraint": {
         "kind": "bring_in",
@@ -3330,7 +3327,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": 2286,
       "rank_constraint": {
         "kind": "bring_in",
@@ -3363,7 +3360,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": 1208,
       "rank_constraint": {
         "kind": "bring_in",
@@ -3404,7 +3401,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": 3413,
       "rank_constraint": {
         "kind": "bring_in",
@@ -3439,7 +3436,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": 1693,
       "rank_constraint": {
         "kind": "bring_in",
@@ -3509,7 +3506,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": 3201,
       "rank_constraint": {
         "kind": "bring_in",
@@ -3554,7 +3551,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": 1389,
       "rank_constraint": {
         "kind": "bring_in",
@@ -3614,9 +3611,9 @@
     },
     {
       "method": "lxr",
-      "valid": true,
-      "edit_distance": 2,
-      "queries_used": 40,
+      "valid": false,
+      "edit_distance": 5,
+      "queries_used": 60,
       "target_rec": 3106,
       "rank_constraint": {
         "kind": "bring_in",
@@ -3674,14 +3671,13 @@
       "original_rec": 2482,
       "constraint_kind": "bring_in",
       "constraint_top_k": 1,
-      "constraint_item": 3106,
-      "hides_competitor": false
+      "constraint_item": 3106
     },
     {
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": 3302,
       "rank_constraint": {
         "kind": "bring_in",
@@ -3724,7 +3720,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": 306,
       "rank_constraint": {
         "kind": "bring_in",
@@ -3756,7 +3752,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": 205,
       "rank_constraint": {
         "kind": "bring_in",
@@ -3812,7 +3808,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": 874,
       "rank_constraint": {
         "kind": "bring_in",
@@ -3873,7 +3869,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": 3367,
       "rank_constraint": {
         "kind": "bring_in",
@@ -3928,7 +3924,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": 1557,
       "rank_constraint": {
         "kind": "bring_in",
@@ -3979,7 +3975,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": 3059,
       "rank_constraint": {
         "kind": "bring_in",
@@ -4028,7 +4024,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": 997,
       "rank_constraint": {
         "kind": "bring_in",
@@ -4087,8 +4083,8 @@
     {
       "method": "lxr",
       "valid": true,
-      "edit_distance": 1,
-      "queries_used": 20,
+      "edit_distance": 4,
+      "queries_used": 48,
       "target_rec": 1821,
       "rank_constraint": {
         "kind": "bring_in",
@@ -4112,7 +4108,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": 3333,
       "rank_constraint": {
         "kind": "bring_in",
@@ -4152,7 +4148,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": 1209,
       "rank_constraint": {
         "kind": "bring_in",
@@ -4215,7 +4211,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": 1410,
       "rank_constraint": {
         "kind": "bring_in",
@@ -4253,7 +4249,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": 1418,
       "rank_constraint": {
         "kind": "bring_in",
@@ -4311,7 +4307,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": 32,
       "rank_constraint": {
         "kind": "bring_in",
@@ -4354,7 +4350,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": 1840,
       "rank_constraint": {
         "kind": "bring_in",
@@ -4396,7 +4392,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": 3066,
       "rank_constraint": {
         "kind": "bring_in",
@@ -4458,7 +4454,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": 886,
       "rank_constraint": {
         "kind": "bring_in",
@@ -4527,7 +4523,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": 469,
       "rank_constraint": {
         "kind": "bring_in",
@@ -4593,9 +4589,9 @@
     },
     {
       "method": "lxr",
-      "valid": true,
-      "edit_distance": 1,
-      "queries_used": 20,
+      "valid": false,
+      "edit_distance": 5,
+      "queries_used": 60,
       "target_rec": 947,
       "rank_constraint": {
         "kind": "bring_in",
@@ -4612,14 +4608,13 @@
       "original_rec": 2955,
       "constraint_kind": "bring_in",
       "constraint_top_k": 1,
-      "constraint_item": 947,
-      "hides_competitor": false
+      "constraint_item": 947
     },
     {
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": 556,
       "rank_constraint": {
         "kind": "bring_in",
@@ -4678,7 +4673,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": 736,
       "rank_constraint": {
         "kind": "bring_in",
@@ -4733,7 +4728,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": 893,
       "rank_constraint": {
         "kind": "bring_in",
@@ -4767,7 +4762,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": 1738,
       "rank_constraint": {
         "kind": "bring_in",
@@ -4793,7 +4788,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": 3412,
       "rank_constraint": {
         "kind": "bring_in",
@@ -4835,7 +4830,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": 296,
       "rank_constraint": {
         "kind": "bring_in",
@@ -4903,7 +4898,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": 1199,
       "rank_constraint": {
         "kind": "bring_in",
@@ -4934,7 +4929,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": 3135,
       "rank_constraint": {
         "kind": "bring_in",
@@ -4964,7 +4959,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": 992,
       "rank_constraint": {
         "kind": "bring_in",
@@ -5015,7 +5010,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": 3058,
       "rank_constraint": {
         "kind": "bring_in",
@@ -5085,7 +5080,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": 1481,
       "rank_constraint": {
         "kind": "bring_in",
@@ -5129,7 +5124,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": 2370,
       "rank_constraint": {
         "kind": "bring_in",
@@ -5168,7 +5163,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": 1350,
       "rank_constraint": {
         "kind": "bring_in",
@@ -5200,7 +5195,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": 2840,
       "rank_constraint": {
         "kind": "bring_in",
@@ -5264,7 +5259,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": 248,
       "rank_constraint": {
         "kind": "bring_in",
@@ -5301,7 +5296,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": 1315,
       "rank_constraint": {
         "kind": "bring_in",
@@ -5325,7 +5320,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": 1058,
       "rank_constraint": {
         "kind": "bring_in",
@@ -5391,7 +5386,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": 254,
       "rank_constraint": {
         "kind": "bring_in",
@@ -5419,7 +5414,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": 2871,
       "rank_constraint": {
         "kind": "bring_in",
@@ -5459,7 +5454,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": 1539,
       "rank_constraint": {
         "kind": "bring_in",
@@ -5498,7 +5493,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": 998,
       "rank_constraint": {
         "kind": "bring_in",
@@ -5532,7 +5527,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": 3380,
       "rank_constraint": {
         "kind": "bring_in",
@@ -5591,7 +5586,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": 3066,
       "rank_constraint": {
         "kind": "bring_in",
@@ -5642,7 +5637,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": 6,
       "rank_constraint": {
         "kind": "bring_in",
@@ -5697,7 +5692,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": 863,
       "rank_constraint": {
         "kind": "bring_in",
@@ -5722,7 +5717,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": 3056,
       "rank_constraint": {
         "kind": "bring_in",
@@ -5755,7 +5750,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": 669,
       "rank_constraint": {
         "kind": "bring_in",
@@ -5782,8 +5777,8 @@
     {
       "method": "lxr",
       "valid": true,
-      "edit_distance": 5,
-      "queries_used": 100,
+      "edit_distance": 4,
+      "queries_used": 48,
       "target_rec": 2966,
       "rank_constraint": {
         "kind": "bring_in",
@@ -5831,7 +5826,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": 2626,
       "rank_constraint": {
         "kind": "bring_in",
@@ -5873,7 +5868,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": 562,
       "rank_constraint": {
         "kind": "bring_in",
@@ -5930,7 +5925,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": 2757,
       "rank_constraint": {
         "kind": "bring_in",
@@ -5998,7 +5993,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": 2834,
       "rank_constraint": {
         "kind": "bring_in",
@@ -6065,7 +6060,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": 721,
       "rank_constraint": {
         "kind": "bring_in",
@@ -6126,7 +6121,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": 1033,
       "rank_constraint": {
         "kind": "bring_in",
@@ -6157,7 +6152,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": 441,
       "rank_constraint": {
         "kind": "bring_in",
@@ -6213,7 +6208,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": 3410,
       "rank_constraint": {
         "kind": "bring_in",
@@ -6276,7 +6271,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": 2594,
       "rank_constraint": {
         "kind": "bring_in",
@@ -6322,7 +6317,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": 997,
       "rank_constraint": {
         "kind": "bring_in",
@@ -6393,7 +6388,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": 3375,
       "rank_constraint": {
         "kind": "bring_in",
@@ -6420,7 +6415,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": 2940,
       "rank_constraint": {
         "kind": "bring_in",
@@ -6466,7 +6461,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": 955,
       "rank_constraint": {
         "kind": "bring_in",
@@ -6528,7 +6523,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": 1585,
       "rank_constraint": {
         "kind": "bring_in",
@@ -6579,7 +6574,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": 2573,
       "rank_constraint": {
         "kind": "bring_in",
@@ -6645,7 +6640,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": 347,
       "rank_constraint": {
         "kind": "bring_in",
@@ -6691,7 +6686,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": 3232,
       "rank_constraint": {
         "kind": "bring_in",
@@ -6719,7 +6714,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": 3263,
       "rank_constraint": {
         "kind": "bring_in",
@@ -6784,7 +6779,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": 3232,
       "rank_constraint": {
         "kind": "bring_in",
@@ -6837,7 +6832,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": 1,
       "rank_constraint": {
         "kind": "bring_in",
@@ -6896,8 +6891,8 @@
     {
       "method": "lxr",
       "valid": true,
-      "edit_distance": 4,
-      "queries_used": 80,
+      "edit_distance": 2,
+      "queries_used": 24,
       "target_rec": 1735,
       "rank_constraint": {
         "kind": "bring_in",
@@ -6925,7 +6920,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": 2735,
       "rank_constraint": {
         "kind": "bring_in",
@@ -6996,7 +6991,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": 2805,
       "rank_constraint": {
         "kind": "bring_in",
@@ -7026,7 +7021,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": 2685,
       "rank_constraint": {
         "kind": "bring_in",
@@ -7058,7 +7053,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": 3114,
       "rank_constraint": {
         "kind": "bring_in",
@@ -7089,7 +7084,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": 2993,
       "rank_constraint": {
         "kind": "bring_in",
@@ -7143,7 +7138,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": 799,
       "rank_constraint": {
         "kind": "bring_in",
@@ -7192,7 +7187,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": 3412,
       "rank_constraint": {
         "kind": "bring_in",
@@ -7233,7 +7228,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": 927,
       "rank_constraint": {
         "kind": "bring_in",
@@ -7278,7 +7273,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": 2204,
       "rank_constraint": {
         "kind": "bring_in",
@@ -7318,7 +7313,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": 2621,
       "rank_constraint": {
         "kind": "bring_in",
@@ -7344,7 +7339,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": 2889,
       "rank_constraint": {
         "kind": "bring_in",
@@ -7392,7 +7387,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": 1828,
       "rank_constraint": {
         "kind": "bring_in",
@@ -7424,7 +7419,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": 353,
       "rank_constraint": {
         "kind": "bring_in",
@@ -7487,7 +7482,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": 3416,
       "rank_constraint": {
         "kind": "bring_in",
@@ -7539,7 +7534,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": 3279,
       "rank_constraint": {
         "kind": "bring_in",
@@ -7600,7 +7595,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": 534,
       "rank_constraint": {
         "kind": "bring_in",
@@ -7667,7 +7662,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": 1888,
       "rank_constraint": {
         "kind": "bring_in",
@@ -7734,7 +7729,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": 2218,
       "rank_constraint": {
         "kind": "bring_in",
@@ -7794,7 +7789,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": 2545,
       "rank_constraint": {
         "kind": "bring_in",
@@ -7853,7 +7848,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": 932,
       "rank_constraint": {
         "kind": "bring_in",
@@ -7898,7 +7893,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": 999,
       "rank_constraint": {
         "kind": "bring_in",
@@ -7941,7 +7936,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": 46,
       "rank_constraint": {
         "kind": "bring_in",
@@ -8008,7 +8003,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": 2654,
       "rank_constraint": {
         "kind": "bring_in",
@@ -8068,7 +8063,7 @@
       "method": "lxr",
       "valid": true,
       "edit_distance": 1,
-      "queries_used": 20,
+      "queries_used": 12,
       "target_rec": 1756,
       "rank_constraint": {
         "kind": "bring_in",
@@ -8093,7 +8088,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": 1630,
       "rank_constraint": {
         "kind": "bring_in",
@@ -8125,7 +8120,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": 3192,
       "rank_constraint": {
         "kind": "bring_in",
@@ -8163,7 +8158,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": 1675,
       "rank_constraint": {
         "kind": "bring_in",
@@ -8197,7 +8192,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": 1820,
       "rank_constraint": {
         "kind": "bring_in",
@@ -8261,7 +8256,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": 2695,
       "rank_constraint": {
         "kind": "bring_in",
@@ -8305,7 +8300,7 @@
       "method": "lxr",
       "valid": true,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": 933,
       "rank_constraint": {
         "kind": "bring_in",
@@ -8334,7 +8329,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": 2595,
       "rank_constraint": {
         "kind": "bring_in",
@@ -8403,7 +8398,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": 1680,
       "rank_constraint": {
         "kind": "bring_in",
@@ -8460,7 +8455,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": 1073,
       "rank_constraint": {
         "kind": "bring_in",
@@ -8511,7 +8506,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": 930,
       "rank_constraint": {
         "kind": "bring_in",
@@ -8579,7 +8574,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": 1951,
       "rank_constraint": {
         "kind": "bring_in",
@@ -8640,9 +8635,9 @@
     },
     {
       "method": "lxr",
-      "valid": true,
-      "edit_distance": 1,
-      "queries_used": 20,
+      "valid": false,
+      "edit_distance": 5,
+      "queries_used": 60,
       "target_rec": 407,
       "rank_constraint": {
         "kind": "bring_in",
@@ -8659,14 +8654,13 @@
       "original_rec": 1944,
       "constraint_kind": "bring_in",
       "constraint_top_k": 1,
-      "constraint_item": 407,
-      "hides_competitor": false
+      "constraint_item": 407
     },
     {
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": 2106,
       "rank_constraint": {
         "kind": "bring_in",
@@ -8713,7 +8707,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": 813,
       "rank_constraint": {
         "kind": "bring_in",
@@ -8757,7 +8751,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": 2747,
       "rank_constraint": {
         "kind": "bring_in",
@@ -8798,7 +8792,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": 2863,
       "rank_constraint": {
         "kind": "bring_in",
@@ -8854,7 +8848,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": 1790,
       "rank_constraint": {
         "kind": "bring_in",
@@ -8887,7 +8881,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": 3021,
       "rank_constraint": {
         "kind": "bring_in",
@@ -8925,7 +8919,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": 3013,
       "rank_constraint": {
         "kind": "bring_in",
@@ -8960,7 +8954,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": 757,
       "rank_constraint": {
         "kind": "bring_in",
@@ -9010,7 +9004,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": 1335,
       "rank_constraint": {
         "kind": "bring_in",
@@ -9068,7 +9062,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": 2926,
       "rank_constraint": {
         "kind": "bring_in",
@@ -9128,7 +9122,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": 2730,
       "rank_constraint": {
         "kind": "bring_in",
@@ -9184,7 +9178,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": 3272,
       "rank_constraint": {
         "kind": "bring_in",
@@ -9231,7 +9225,7 @@
       "method": "lxr",
       "valid": true,
       "edit_distance": 4,
-      "queries_used": 80,
+      "queries_used": 48,
       "target_rec": 804,
       "rank_constraint": {
         "kind": "bring_in",
@@ -9276,7 +9270,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": 649,
       "rank_constraint": {
         "kind": "bring_in",
@@ -9313,7 +9307,7 @@
       "method": "lxr",
       "valid": true,
       "edit_distance": 1,
-      "queries_used": 20,
+      "queries_used": 12,
       "target_rec": 3364,
       "rank_constraint": {
         "kind": "bring_in",
@@ -9377,7 +9371,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": 271,
       "rank_constraint": {
         "kind": "bring_in",
@@ -9415,7 +9409,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": 1280,
       "rank_constraint": {
         "kind": "bring_in",
@@ -9458,7 +9452,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": 1631,
       "rank_constraint": {
         "kind": "bring_in",
@@ -9495,7 +9489,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": 909,
       "rank_constraint": {
         "kind": "bring_in",
@@ -9549,7 +9543,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": 909,
       "rank_constraint": {
         "kind": "bring_in",
@@ -9575,9 +9569,9 @@
     },
     {
       "method": "lxr",
-      "valid": true,
-      "edit_distance": 4,
-      "queries_used": 80,
+      "valid": false,
+      "edit_distance": 5,
+      "queries_used": 60,
       "target_rec": 1020,
       "rank_constraint": {
         "kind": "bring_in",
@@ -9612,14 +9606,13 @@
       "original_rec": 562,
       "constraint_kind": "bring_in",
       "constraint_top_k": 1,
-      "constraint_item": 1020,
-      "hides_competitor": false
+      "constraint_item": 1020
     },
     {
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": 1412,
       "rank_constraint": {
         "kind": "bring_in",
@@ -9662,7 +9655,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": 1942,
       "rank_constraint": {
         "kind": "bring_in",
@@ -9692,7 +9685,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": 2068,
       "rank_constraint": {
         "kind": "bring_in",
@@ -9745,7 +9738,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": 1934,
       "rank_constraint": {
         "kind": "bring_in",
@@ -9812,7 +9805,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": 1189,
       "rank_constraint": {
         "kind": "bring_in",
@@ -9855,7 +9848,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": 2724,
       "rank_constraint": {
         "kind": "bring_in",
@@ -9885,7 +9878,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": 3246,
       "rank_constraint": {
         "kind": "bring_in",
@@ -9932,7 +9925,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": 33,
       "rank_constraint": {
         "kind": "bring_in",
@@ -9957,7 +9950,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": 2332,
       "rank_constraint": {
         "kind": "bring_in",
@@ -9981,7 +9974,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": 2060,
       "rank_constraint": {
         "kind": "bring_in",
@@ -10022,7 +10015,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": 909,
       "rank_constraint": {
         "kind": "bring_in",
@@ -10065,7 +10058,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": 1451,
       "rank_constraint": {
         "kind": "bring_in",
@@ -10101,7 +10094,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": 955,
       "rank_constraint": {
         "kind": "bring_in",
@@ -10141,8 +10134,8 @@
     {
       "method": "lxr",
       "valid": true,
-      "edit_distance": 1,
-      "queries_used": 20,
+      "edit_distance": 5,
+      "queries_used": 60,
       "target_rec": 3201,
       "rank_constraint": {
         "kind": "bring_in",
@@ -10166,7 +10159,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": 1158,
       "rank_constraint": {
         "kind": "bring_in",
@@ -10213,7 +10206,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": 947,
       "rank_constraint": {
         "kind": "bring_in",
@@ -10271,9 +10264,9 @@
     },
     {
       "method": "lxr",
-      "valid": false,
+      "valid": true,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": 2800,
       "rank_constraint": {
         "kind": "bring_in",
@@ -10292,13 +10285,14 @@
       "original_rec": 2795,
       "constraint_kind": "bring_in",
       "constraint_top_k": 1,
-      "constraint_item": 2800
+      "constraint_item": 2800,
+      "hides_competitor": false
     },
     {
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": 817,
       "rank_constraint": {
         "kind": "bring_in",
@@ -10368,7 +10362,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": 3114,
       "rank_constraint": {
         "kind": "bring_in",
@@ -10427,7 +10421,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": 684,
       "rank_constraint": {
         "kind": "bring_in",
@@ -10468,9 +10462,9 @@
     },
     {
       "method": "lxr",
-      "valid": true,
-      "edit_distance": 1,
-      "queries_used": 20,
+      "valid": false,
+      "edit_distance": 5,
+      "queries_used": 60,
       "target_rec": 1321,
       "rank_constraint": {
         "kind": "bring_in",
@@ -10490,14 +10484,13 @@
       "original_rec": 10,
       "constraint_kind": "bring_in",
       "constraint_top_k": 1,
-      "constraint_item": 1321,
-      "hides_competitor": false
+      "constraint_item": 1321
     },
     {
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": 2411,
       "rank_constraint": {
         "kind": "bring_in",
@@ -10522,7 +10515,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": 2936,
       "rank_constraint": {
         "kind": "bring_in",
@@ -10573,9 +10566,9 @@
     },
     {
       "method": "lxr",
-      "valid": false,
+      "valid": true,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": 2735,
       "rank_constraint": {
         "kind": "bring_in",
@@ -10617,13 +10610,14 @@
       "original_rec": 3059,
       "constraint_kind": "bring_in",
       "constraint_top_k": 1,
-      "constraint_item": 2735
+      "constraint_item": 2735,
+      "hides_competitor": false
     },
     {
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": 586,
       "rank_constraint": {
         "kind": "bring_in",
@@ -10653,7 +10647,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": 316,
       "rank_constraint": {
         "kind": "bring_in",
@@ -10691,7 +10685,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": 44,
       "rank_constraint": {
         "kind": "bring_in",
@@ -10757,7 +10751,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": 3028,
       "rank_constraint": {
         "kind": "bring_in",
@@ -10786,9 +10780,9 @@
     },
     {
       "method": "lxr",
-      "valid": true,
+      "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": 3168,
       "rank_constraint": {
         "kind": "bring_in",
@@ -10808,14 +10802,13 @@
       "original_rec": 2868,
       "constraint_kind": "bring_in",
       "constraint_top_k": 1,
-      "constraint_item": 3168,
-      "hides_competitor": false
+      "constraint_item": 3168
     },
     {
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": 2842,
       "rank_constraint": {
         "kind": "bring_in",
@@ -10882,7 +10875,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": 1333,
       "rank_constraint": {
         "kind": "bring_in",
@@ -10951,7 +10944,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": 924,
       "rank_constraint": {
         "kind": "bring_in",
@@ -11022,7 +11015,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": 3331,
       "rank_constraint": {
         "kind": "bring_in",
@@ -11081,7 +11074,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": 1331,
       "rank_constraint": {
         "kind": "bring_in",
@@ -11131,7 +11124,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": 106,
       "rank_constraint": {
         "kind": "bring_in",
@@ -11176,7 +11169,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": 1020,
       "rank_constraint": {
         "kind": "bring_in",
@@ -11204,7 +11197,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": 35,
       "rank_constraint": {
         "kind": "bring_in",
@@ -11260,7 +11253,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": 3115,
       "rank_constraint": {
         "kind": "bring_in",
@@ -11298,7 +11291,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": 1382,
       "rank_constraint": {
         "kind": "bring_in",
@@ -11328,7 +11321,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": 2490,
       "rank_constraint": {
         "kind": "bring_in",
@@ -11368,7 +11361,7 @@
       "method": "lxr",
       "valid": true,
       "edit_distance": 2,
-      "queries_used": 40,
+      "queries_used": 24,
       "target_rec": 545,
       "rank_constraint": {
         "kind": "bring_in",
@@ -11393,7 +11386,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": 38,
       "rank_constraint": {
         "kind": "bring_in",
@@ -11442,9 +11435,9 @@
     },
     {
       "method": "lxr",
-      "valid": true,
-      "edit_distance": 2,
-      "queries_used": 40,
+      "valid": false,
+      "edit_distance": 5,
+      "queries_used": 60,
       "target_rec": 2414,
       "rank_constraint": {
         "kind": "bring_in",
@@ -11467,14 +11460,13 @@
       "original_rec": 2577,
       "constraint_kind": "bring_in",
       "constraint_top_k": 1,
-      "constraint_item": 2414,
-      "hides_competitor": false
+      "constraint_item": 2414
     },
     {
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": 206,
       "rank_constraint": {
         "kind": "bring_in",
@@ -11511,7 +11503,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": 950,
       "rank_constraint": {
         "kind": "bring_in",
@@ -11552,9 +11544,9 @@
     },
     {
       "method": "lxr",
-      "valid": true,
+      "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": 147,
       "rank_constraint": {
         "kind": "bring_in",
@@ -11616,14 +11608,13 @@
       "original_rec": 242,
       "constraint_kind": "bring_in",
       "constraint_top_k": 1,
-      "constraint_item": 147,
-      "hides_competitor": false
+      "constraint_item": 147
     },
     {
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": 130,
       "rank_constraint": {
         "kind": "bring_in",
@@ -11693,7 +11684,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": 6,
       "rank_constraint": {
         "kind": "bring_in",
@@ -11747,7 +11738,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": 3091,
       "rank_constraint": {
         "kind": "bring_in",
@@ -11809,7 +11800,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": 1464,
       "rank_constraint": {
         "kind": "bring_in",
@@ -11858,7 +11849,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": 2423,
       "rank_constraint": {
         "kind": "bring_in",
@@ -11915,8 +11906,8 @@
     {
       "method": "lxr",
       "valid": true,
-      "edit_distance": 5,
-      "queries_used": 100,
+      "edit_distance": 3,
+      "queries_used": 36,
       "target_rec": 1847,
       "rank_constraint": {
         "kind": "bring_in",
@@ -11983,7 +11974,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": 1181,
       "rank_constraint": {
         "kind": "bring_in",
@@ -12047,7 +12038,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": 931,
       "rank_constraint": {
         "kind": "bring_in",
@@ -12090,8 +12081,8 @@
     },
     {
       "method": "lxr",
-      "valid": true,
-      "edit_distance": 3,
+      "valid": false,
+      "edit_distance": 5,
       "queries_used": 60,
       "target_rec": 900,
       "rank_constraint": {
@@ -12151,14 +12142,13 @@
       "original_rec": 1410,
       "constraint_kind": "bring_in",
       "constraint_top_k": 1,
-      "constraint_item": 900,
-      "hides_competitor": false
+      "constraint_item": 900
     },
     {
       "method": "lxr",
-      "valid": false,
+      "valid": true,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": 1069,
       "rank_constraint": {
         "kind": "bring_in",
@@ -12198,13 +12188,14 @@
       "original_rec": 1058,
       "constraint_kind": "bring_in",
       "constraint_top_k": 1,
-      "constraint_item": 1069
+      "constraint_item": 1069,
+      "hides_competitor": false
     },
     {
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": 47,
       "rank_constraint": {
         "kind": "bring_in",
@@ -12232,7 +12223,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": 1616,
       "rank_constraint": {
         "kind": "bring_in",
@@ -12282,7 +12273,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": 3078,
       "rank_constraint": {
         "kind": "bring_in",
@@ -12324,7 +12315,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": 1041,
       "rank_constraint": {
         "kind": "bring_in",
@@ -12362,7 +12353,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": 49,
       "rank_constraint": {
         "kind": "bring_in",
@@ -12407,7 +12398,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": 1126,
       "rank_constraint": {
         "kind": "bring_in",
@@ -12469,7 +12460,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": 1360,
       "rank_constraint": {
         "kind": "bring_in",
@@ -12518,7 +12509,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": 1762,
       "rank_constraint": {
         "kind": "bring_in",
@@ -12571,7 +12562,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": 1691,
       "rank_constraint": {
         "kind": "bring_in",
@@ -12630,7 +12621,7 @@
       "method": "lxr",
       "valid": true,
       "edit_distance": 1,
-      "queries_used": 20,
+      "queries_used": 12,
       "target_rec": 2046,
       "rank_constraint": {
         "kind": "bring_in",
@@ -12659,7 +12650,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": 955,
       "rank_constraint": {
         "kind": "bring_in",
@@ -12730,7 +12721,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": 118,
       "rank_constraint": {
         "kind": "bring_in",
@@ -12794,7 +12785,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": 1195,
       "rank_constraint": {
         "kind": "bring_in",
@@ -12856,7 +12847,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": 1638,
       "rank_constraint": {
         "kind": "bring_in",
@@ -12882,7 +12873,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": 1921,
       "rank_constraint": {
         "kind": "bring_in",
@@ -12918,7 +12909,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": 2577,
       "rank_constraint": {
         "kind": "bring_in",
@@ -12947,7 +12938,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": 3234,
       "rank_constraint": {
         "kind": "bring_in",
@@ -12992,9 +12983,9 @@
     },
     {
       "method": "lxr",
-      "valid": true,
+      "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": 2413,
       "rank_constraint": {
         "kind": "bring_in",
@@ -13029,14 +13020,13 @@
       "original_rec": 676,
       "constraint_kind": "bring_in",
       "constraint_top_k": 1,
-      "constraint_item": 2413,
-      "hides_competitor": false
+      "constraint_item": 2413
     },
     {
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": 2067,
       "rank_constraint": {
         "kind": "bring_in",
@@ -13069,9 +13059,9 @@
     },
     {
       "method": "lxr",
-      "valid": false,
+      "valid": true,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": 2329,
       "rank_constraint": {
         "kind": "bring_in",
@@ -13115,13 +13105,14 @@
       "original_rec": 1572,
       "constraint_kind": "bring_in",
       "constraint_top_k": 1,
-      "constraint_item": 2329
+      "constraint_item": 2329,
+      "hides_competitor": false
     },
     {
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": 2825,
       "rank_constraint": {
         "kind": "bring_in",
@@ -13173,7 +13164,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": 242,
       "rank_constraint": {
         "kind": "bring_in",
@@ -13206,7 +13197,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": 2968,
       "rank_constraint": {
         "kind": "bring_in",
@@ -13276,7 +13267,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": 3335,
       "rank_constraint": {
         "kind": "bring_in",
@@ -13345,7 +13336,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": 2343,
       "rank_constraint": {
         "kind": "bring_in",
@@ -13406,7 +13397,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": 2777,
       "rank_constraint": {
         "kind": "bring_in",
@@ -13461,7 +13452,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": 32,
       "rank_constraint": {
         "kind": "bring_in",
@@ -13531,7 +13522,7 @@
     {
       "method": "lxr",
       "valid": true,
-      "edit_distance": 3,
+      "edit_distance": 5,
       "queries_used": 60,
       "target_rec": 1077,
       "rank_constraint": {
@@ -13561,7 +13552,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": 3301,
       "rank_constraint": {
         "kind": "bring_in",
@@ -13606,7 +13597,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": 1025,
       "rank_constraint": {
         "kind": "bring_in",
@@ -13674,9 +13665,9 @@
     },
     {
       "method": "lxr",
-      "valid": true,
-      "edit_distance": 4,
-      "queries_used": 80,
+      "valid": false,
+      "edit_distance": 5,
+      "queries_used": 60,
       "target_rec": 1074,
       "rank_constraint": {
         "kind": "bring_in",
@@ -13703,14 +13694,13 @@
       "original_rec": 549,
       "constraint_kind": "bring_in",
       "constraint_top_k": 1,
-      "constraint_item": 1074,
-      "hides_competitor": false
+      "constraint_item": 1074
     },
     {
       "method": "lxr",
       "valid": true,
       "edit_distance": 2,
-      "queries_used": 40,
+      "queries_used": 24,
       "target_rec": 1682,
       "rank_constraint": {
         "kind": "bring_in",
@@ -13735,7 +13725,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": 1960,
       "rank_constraint": {
         "kind": "bring_in",
@@ -13787,7 +13777,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": 1542,
       "rank_constraint": {
         "kind": "bring_in",
@@ -13825,7 +13815,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": 418,
       "rank_constraint": {
         "kind": "bring_in",
@@ -13889,7 +13879,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": 3276,
       "rank_constraint": {
         "kind": "bring_in",
@@ -13912,8 +13902,8 @@
     {
       "method": "lxr",
       "valid": true,
-      "edit_distance": 4,
-      "queries_used": 80,
+      "edit_distance": 3,
+      "queries_used": 36,
       "target_rec": 2315,
       "rank_constraint": {
         "kind": "bring_in",
@@ -13972,7 +13962,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": 955,
       "rank_constraint": {
         "kind": "bring_in",
@@ -14015,7 +14005,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": 3076,
       "rank_constraint": {
         "kind": "bring_in",
@@ -14063,7 +14053,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": 1191,
       "rank_constraint": {
         "kind": "bring_in",
@@ -14106,7 +14096,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": 2988,
       "rank_constraint": {
         "kind": "bring_in",
@@ -14139,7 +14129,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": 1784,
       "rank_constraint": {
         "kind": "bring_in",
@@ -14192,7 +14182,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": 2769,
       "rank_constraint": {
         "kind": "bring_in",
@@ -14241,7 +14231,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": 128,
       "rank_constraint": {
         "kind": "bring_in",
@@ -14275,7 +14265,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": 1634,
       "rank_constraint": {
         "kind": "bring_in",
@@ -14325,9 +14315,9 @@
     },
     {
       "method": "lxr",
-      "valid": false,
+      "valid": true,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": 927,
       "rank_constraint": {
         "kind": "bring_in",
@@ -14378,13 +14368,14 @@
       "original_rec": 2371,
       "constraint_kind": "bring_in",
       "constraint_top_k": 1,
-      "constraint_item": 927
+      "constraint_item": 927,
+      "hides_competitor": false
     },
     {
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": 2745,
       "rank_constraint": {
         "kind": "bring_in",
@@ -14408,9 +14399,9 @@
     },
     {
       "method": "lxr",
-      "valid": false,
+      "valid": true,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": 2757,
       "rank_constraint": {
         "kind": "bring_in",
@@ -14434,13 +14425,14 @@
       "original_rec": 3234,
       "constraint_kind": "bring_in",
       "constraint_top_k": 1,
-      "constraint_item": 2757
+      "constraint_item": 2757,
+      "hides_competitor": false
     },
     {
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": 1001,
       "rank_constraint": {
         "kind": "bring_in",
@@ -14492,7 +14484,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": 924,
       "rank_constraint": {
         "kind": "bring_in",
@@ -14554,9 +14546,9 @@
     },
     {
       "method": "lxr",
-      "valid": false,
-      "edit_distance": 5,
-      "queries_used": 100,
+      "valid": true,
+      "edit_distance": 4,
+      "queries_used": 48,
       "target_rec": 3387,
       "rank_constraint": {
         "kind": "bring_in",
@@ -14575,13 +14567,14 @@
       "original_rec": 3391,
       "constraint_kind": "bring_in",
       "constraint_top_k": 1,
-      "constraint_item": 3387
+      "constraint_item": 3387,
+      "hides_competitor": false
     },
     {
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": 1481,
       "rank_constraint": {
         "kind": "bring_in",
@@ -14630,7 +14623,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": 2033,
       "rank_constraint": {
         "kind": "bring_in",
@@ -14653,7 +14646,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": 2134,
       "rank_constraint": {
         "kind": "bring_in",
@@ -14721,7 +14714,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": 1178,
       "rank_constraint": {
         "kind": "bring_in",
@@ -14784,9 +14777,9 @@
     },
     {
       "method": "lxr",
-      "valid": false,
-      "edit_distance": 5,
-      "queries_used": 100,
+      "valid": true,
+      "edit_distance": 4,
+      "queries_used": 48,
       "target_rec": 1009,
       "rank_constraint": {
         "kind": "bring_in",
@@ -14821,13 +14814,14 @@
       "original_rec": 3413,
       "constraint_kind": "bring_in",
       "constraint_top_k": 1,
-      "constraint_item": 1009
+      "constraint_item": 1009,
+      "hides_competitor": false
     },
     {
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": 2237,
       "rank_constraint": {
         "kind": "bring_in",
@@ -14885,7 +14879,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": 1065,
       "rank_constraint": {
         "kind": "bring_in",
@@ -14956,7 +14950,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": 3309,
       "rank_constraint": {
         "kind": "bring_in",
@@ -15019,7 +15013,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": 1280,
       "rank_constraint": {
         "kind": "bring_in",
@@ -15088,7 +15082,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": 2459,
       "rank_constraint": {
         "kind": "bring_in",
@@ -15139,7 +15133,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": 1914,
       "rank_constraint": {
         "kind": "bring_in",
@@ -15179,7 +15173,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": 915,
       "rank_constraint": {
         "kind": "bring_in",
@@ -15210,7 +15204,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": 1024,
       "rank_constraint": {
         "kind": "bring_in",
@@ -15252,9 +15246,9 @@
     },
     {
       "method": "lxr",
-      "valid": false,
-      "edit_distance": 5,
-      "queries_used": 100,
+      "valid": true,
+      "edit_distance": 4,
+      "queries_used": 48,
       "target_rec": 1735,
       "rank_constraint": {
         "kind": "bring_in",
@@ -15285,13 +15279,14 @@
       "original_rec": 334,
       "constraint_kind": "bring_in",
       "constraint_top_k": 1,
-      "constraint_item": 1735
+      "constraint_item": 1735,
+      "hides_competitor": false
     },
     {
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": 1655,
       "rank_constraint": {
         "kind": "bring_in",
@@ -15330,7 +15325,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": 1228,
       "rank_constraint": {
         "kind": "bring_in",
@@ -15377,7 +15372,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": 2722,
       "rank_constraint": {
         "kind": "bring_in",
@@ -15446,7 +15441,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": 658,
       "rank_constraint": {
         "kind": "bring_in",
@@ -15504,7 +15499,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": 3263,
       "rank_constraint": {
         "kind": "bring_in",
@@ -15566,7 +15561,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": 1626,
       "rank_constraint": {
         "kind": "bring_in",
@@ -15625,7 +15620,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": 403,
       "rank_constraint": {
         "kind": "bring_in",
@@ -15671,7 +15666,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": 2231,
       "rank_constraint": {
         "kind": "bring_in",
@@ -15740,7 +15735,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": 437,
       "rank_constraint": {
         "kind": "bring_in",
@@ -15794,9 +15789,9 @@
     },
     {
       "method": "lxr",
-      "valid": false,
-      "edit_distance": 5,
-      "queries_used": 100,
+      "valid": true,
+      "edit_distance": 2,
+      "queries_used": 24,
       "target_rec": 1053,
       "rank_constraint": {
         "kind": "bring_in",
@@ -15851,13 +15846,14 @@
       "original_rec": 3028,
       "constraint_kind": "bring_in",
       "constraint_top_k": 1,
-      "constraint_item": 1053
+      "constraint_item": 1053,
+      "hides_competitor": false
     },
     {
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": 547,
       "rank_constraint": {
         "kind": "bring_in",
@@ -15904,7 +15900,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": 2033,
       "rank_constraint": {
         "kind": "bring_in",
@@ -15933,7 +15929,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": 930,
       "rank_constraint": {
         "kind": "bring_in",
@@ -15977,7 +15973,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": 1621,
       "rank_constraint": {
         "kind": "bring_in",
@@ -16018,7 +16014,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": 1451,
       "rank_constraint": {
         "kind": "bring_in",
@@ -16063,7 +16059,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": 2748,
       "rank_constraint": {
         "kind": "bring_in",
@@ -16126,7 +16122,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": 2843,
       "rank_constraint": {
         "kind": "bring_in",
@@ -16157,7 +16153,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": 2805,
       "rank_constraint": {
         "kind": "bring_in",
@@ -16201,9 +16197,9 @@
     },
     {
       "method": "lxr",
-      "valid": false,
+      "valid": true,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": 2733,
       "rank_constraint": {
         "kind": "bring_in",
@@ -16254,13 +16250,14 @@
       "original_rec": 2721,
       "constraint_kind": "bring_in",
       "constraint_top_k": 1,
-      "constraint_item": 2733
+      "constraint_item": 2733,
+      "hides_competitor": false
     },
     {
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": 1053,
       "rank_constraint": {
         "kind": "bring_in",
@@ -16331,7 +16328,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": 2007,
       "rank_constraint": {
         "kind": "bring_in",
@@ -16383,7 +16380,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": 2170,
       "rank_constraint": {
         "kind": "bring_in",
@@ -16434,7 +16431,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": 3357,
       "rank_constraint": {
         "kind": "bring_in",
@@ -16489,7 +16486,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": 1852,
       "rank_constraint": {
         "kind": "bring_in",
@@ -16550,7 +16547,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": 1627,
       "rank_constraint": {
         "kind": "bring_in",
@@ -16573,7 +16570,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": 1005,
       "rank_constraint": {
         "kind": "bring_in",
@@ -16632,7 +16629,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": 1019,
       "rank_constraint": {
         "kind": "bring_in",
@@ -16665,7 +16662,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": 1412,
       "rank_constraint": {
         "kind": "bring_in",
@@ -16730,8 +16727,8 @@
     {
       "method": "lxr",
       "valid": true,
-      "edit_distance": 3,
-      "queries_used": 60,
+      "edit_distance": 2,
+      "queries_used": 24,
       "target_rec": 3301,
       "rank_constraint": {
         "kind": "bring_in",
@@ -16756,7 +16753,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": 2656,
       "rank_constraint": {
         "kind": "bring_in",
@@ -16814,7 +16811,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": 2857,
       "rank_constraint": {
         "kind": "bring_in",
@@ -16864,7 +16861,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": 294,
       "rank_constraint": {
         "kind": "bring_in",
@@ -16885,9 +16882,9 @@
     },
     {
       "method": "lxr",
-      "valid": true,
-      "edit_distance": 2,
-      "queries_used": 40,
+      "valid": false,
+      "edit_distance": 5,
+      "queries_used": 60,
       "target_rec": 145,
       "rank_constraint": {
         "kind": "bring_in",
@@ -16905,14 +16902,13 @@
       "original_rec": 157,
       "constraint_kind": "bring_in",
       "constraint_top_k": 1,
-      "constraint_item": 145,
-      "hides_competitor": false
+      "constraint_item": 145
     },
     {
       "method": "lxr",
-      "valid": true,
+      "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": 1975,
       "rank_constraint": {
         "kind": "bring_in",
@@ -16965,14 +16961,13 @@
       "original_rec": 279,
       "constraint_kind": "bring_in",
       "constraint_top_k": 1,
-      "constraint_item": 1975,
-      "hides_competitor": false
+      "constraint_item": 1975
     },
     {
       "method": "lxr",
-      "valid": true,
-      "edit_distance": 2,
-      "queries_used": 40,
+      "valid": false,
+      "edit_distance": 5,
+      "queries_used": 60,
       "target_rec": 2730,
       "rank_constraint": {
         "kind": "bring_in",
@@ -17008,14 +17003,13 @@
       "original_rec": 3059,
       "constraint_kind": "bring_in",
       "constraint_top_k": 1,
-      "constraint_item": 2730,
-      "hides_competitor": false
+      "constraint_item": 2730
     },
     {
       "method": "lxr",
-      "valid": false,
+      "valid": true,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": 2371,
       "rank_constraint": {
         "kind": "bring_in",
@@ -17039,13 +17033,14 @@
       "original_rec": 503,
       "constraint_kind": "bring_in",
       "constraint_top_k": 1,
-      "constraint_item": 2371
+      "constraint_item": 2371,
+      "hides_competitor": false
     },
     {
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": 1351,
       "rank_constraint": {
         "kind": "bring_in",
@@ -17111,7 +17106,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": 83,
       "rank_constraint": {
         "kind": "bring_in",
@@ -17144,7 +17139,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": 526,
       "rank_constraint": {
         "kind": "bring_in",
@@ -17200,7 +17195,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": 2639,
       "rank_constraint": {
         "kind": "bring_in",
@@ -17225,7 +17220,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": 3035,
       "rank_constraint": {
         "kind": "bring_in",
@@ -17272,7 +17267,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": 516,
       "rank_constraint": {
         "kind": "bring_in",
@@ -17308,7 +17303,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": 1360,
       "rank_constraint": {
         "kind": "bring_in",
@@ -17356,7 +17351,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": 948,
       "rank_constraint": {
         "kind": "bring_in",
@@ -17408,7 +17403,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": 489,
       "rank_constraint": {
         "kind": "bring_in",
@@ -17463,7 +17458,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": 1321,
       "rank_constraint": {
         "kind": "bring_in",
@@ -17495,7 +17490,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": 3357,
       "rank_constraint": {
         "kind": "bring_in",
@@ -17527,7 +17522,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": 2792,
       "rank_constraint": {
         "kind": "bring_in",
@@ -17587,9 +17582,9 @@
     },
     {
       "method": "lxr",
-      "valid": false,
-      "edit_distance": 5,
-      "queries_used": 100,
+      "valid": true,
+      "edit_distance": 4,
+      "queries_used": 48,
       "target_rec": 1588,
       "rank_constraint": {
         "kind": "bring_in",
@@ -17634,13 +17629,14 @@
       "original_rec": 267,
       "constraint_kind": "bring_in",
       "constraint_top_k": 1,
-      "constraint_item": 1588
+      "constraint_item": 1588,
+      "hides_competitor": false
     },
     {
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": 645,
       "rank_constraint": {
         "kind": "bring_in",
@@ -17696,7 +17692,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": 738,
       "rank_constraint": {
         "kind": "bring_in",
@@ -17732,7 +17728,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": 1561,
       "rank_constraint": {
         "kind": "bring_in",
@@ -17760,7 +17756,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": 3261,
       "rank_constraint": {
         "kind": "bring_in",
@@ -17794,7 +17790,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": 2833,
       "rank_constraint": {
         "kind": "bring_in",
@@ -17832,7 +17828,7 @@
       "method": "lxr",
       "valid": true,
       "edit_distance": 1,
-      "queries_used": 20,
+      "queries_used": 12,
       "target_rec": 682,
       "rank_constraint": {
         "kind": "bring_in",
@@ -17890,8 +17886,8 @@
     {
       "method": "lxr",
       "valid": true,
-      "edit_distance": 3,
-      "queries_used": 60,
+      "edit_distance": 2,
+      "queries_used": 24,
       "target_rec": 158,
       "rank_constraint": {
         "kind": "bring_in",
@@ -17931,7 +17927,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": 333,
       "rank_constraint": {
         "kind": "bring_in",
@@ -17959,7 +17955,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": 2163,
       "rank_constraint": {
         "kind": "bring_in",
@@ -17985,9 +17981,9 @@
     },
     {
       "method": "lxr",
-      "valid": false,
-      "edit_distance": 5,
-      "queries_used": 100,
+      "valid": true,
+      "edit_distance": 4,
+      "queries_used": 48,
       "target_rec": 248,
       "rank_constraint": {
         "kind": "bring_in",
@@ -18015,13 +18011,14 @@
       "original_rec": 400,
       "constraint_kind": "bring_in",
       "constraint_top_k": 1,
-      "constraint_item": 248
+      "constraint_item": 248,
+      "hides_competitor": false
     },
     {
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": 402,
       "rank_constraint": {
         "kind": "bring_in",
@@ -18063,7 +18060,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": 2911,
       "rank_constraint": {
         "kind": "bring_in",
@@ -18102,7 +18099,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": 2855,
       "rank_constraint": {
         "kind": "bring_in",
@@ -18167,7 +18164,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": 3188,
       "rank_constraint": {
         "kind": "bring_in",
@@ -18221,7 +18218,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": 2459,
       "rank_constraint": {
         "kind": "bring_in",
@@ -18261,9 +18258,9 @@
     },
     {
       "method": "lxr",
-      "valid": true,
+      "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": 1016,
       "rank_constraint": {
         "kind": "bring_in",
@@ -18313,14 +18310,13 @@
       "original_rec": 1138,
       "constraint_kind": "bring_in",
       "constraint_top_k": 1,
-      "constraint_item": 1016,
-      "hides_competitor": false
+      "constraint_item": 1016
     },
     {
       "method": "lxr",
-      "valid": true,
-      "edit_distance": 1,
-      "queries_used": 20,
+      "valid": false,
+      "edit_distance": 5,
+      "queries_used": 60,
       "target_rec": 1714,
       "rank_constraint": {
         "kind": "bring_in",
@@ -18337,14 +18333,13 @@
       "original_rec": 1324,
       "constraint_kind": "bring_in",
       "constraint_top_k": 1,
-      "constraint_item": 1714,
-      "hides_competitor": false
+      "constraint_item": 1714
     },
     {
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": 177,
       "rank_constraint": {
         "kind": "bring_in",
@@ -18396,7 +18391,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": 33,
       "rank_constraint": {
         "kind": "bring_in",
@@ -18442,7 +18437,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": 2984,
       "rank_constraint": {
         "kind": "bring_in",
@@ -18467,7 +18462,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": 3376,
       "rank_constraint": {
         "kind": "bring_in",
@@ -18512,7 +18507,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": 3114,
       "rank_constraint": {
         "kind": "bring_in",
@@ -18539,7 +18534,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": 97,
       "rank_constraint": {
         "kind": "bring_in",
@@ -18569,7 +18564,7 @@
       "method": "lxr",
       "valid": true,
       "edit_distance": 1,
-      "queries_used": 20,
+      "queries_used": 12,
       "target_rec": 3397,
       "rank_constraint": {
         "kind": "bring_in",
@@ -18593,7 +18588,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": 2039,
       "rank_constraint": {
         "kind": "bring_in",
@@ -18635,7 +18630,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": 2934,
       "rank_constraint": {
         "kind": "bring_in",
@@ -18702,7 +18697,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": 1445,
       "rank_constraint": {
         "kind": "bring_in",
@@ -18730,7 +18725,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": 3201,
       "rank_constraint": {
         "kind": "bring_in",
@@ -18797,7 +18792,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": 3232,
       "rank_constraint": {
         "kind": "bring_in",
@@ -18857,7 +18852,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": 1022,
       "rank_constraint": {
         "kind": "bring_in",
@@ -18894,7 +18889,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": 3022,
       "rank_constraint": {
         "kind": "bring_in",
@@ -18933,7 +18928,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": 1019,
       "rank_constraint": {
         "kind": "bring_in",
@@ -18992,8 +18987,8 @@
     {
       "method": "lxr",
       "valid": true,
-      "edit_distance": 3,
-      "queries_used": 60,
+      "edit_distance": 4,
+      "queries_used": 48,
       "target_rec": 909,
       "rank_constraint": {
         "kind": "bring_in",
@@ -19018,7 +19013,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": 2761,
       "rank_constraint": {
         "kind": "bring_in",
@@ -19083,7 +19078,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": 2926,
       "rank_constraint": {
         "kind": "bring_in",
@@ -19123,7 +19118,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": 1770,
       "rank_constraint": {
         "kind": "bring_in",
@@ -19193,7 +19188,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": 2333,
       "rank_constraint": {
         "kind": "bring_in",
@@ -19242,7 +19237,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": 2868,
       "rank_constraint": {
         "kind": "bring_in",
@@ -19277,8 +19272,8 @@
     {
       "method": "lxr",
       "valid": true,
-      "edit_distance": 1,
-      "queries_used": 20,
+      "edit_distance": 3,
+      "queries_used": 36,
       "target_rec": 3,
       "rank_constraint": {
         "kind": "bring_in",
@@ -19301,9 +19296,9 @@
     },
     {
       "method": "lxr",
-      "valid": false,
+      "valid": true,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": 279,
       "rank_constraint": {
         "kind": "bring_in",
@@ -19327,13 +19322,14 @@
       "original_rec": 2681,
       "constraint_kind": "bring_in",
       "constraint_top_k": 1,
-      "constraint_item": 279
+      "constraint_item": 279,
+      "hides_competitor": false
     },
     {
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": 1497,
       "rank_constraint": {
         "kind": "bring_in",
@@ -19369,7 +19365,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": 3018,
       "rank_constraint": {
         "kind": "bring_in",
@@ -19413,7 +19409,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": 2184,
       "rank_constraint": {
         "kind": "bring_in",
@@ -19474,7 +19470,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": 2371,
       "rank_constraint": {
         "kind": "bring_in",
@@ -19536,7 +19532,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": 2631,
       "rank_constraint": {
         "kind": "bring_in",
@@ -19588,7 +19584,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": 3414,
       "rank_constraint": {
         "kind": "bring_in",
@@ -19623,7 +19619,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": 2843,
       "rank_constraint": {
         "kind": "bring_in",
@@ -19677,8 +19673,8 @@
     },
     {
       "method": "lxr",
-      "valid": true,
-      "edit_distance": 3,
+      "valid": false,
+      "edit_distance": 5,
       "queries_used": 60,
       "target_rec": 2810,
       "rank_constraint": {
@@ -19712,14 +19708,13 @@
       "original_rec": 678,
       "constraint_kind": "bring_in",
       "constraint_top_k": 1,
-      "constraint_item": 2810,
-      "hides_competitor": false
+      "constraint_item": 2810
     },
     {
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": 1698,
       "rank_constraint": {
         "kind": "bring_in",
@@ -19763,7 +19758,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": 3078,
       "rank_constraint": {
         "kind": "bring_in",
@@ -19788,7 +19783,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": 1866,
       "rank_constraint": {
         "kind": "bring_in",
@@ -19828,7 +19823,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": 1068,
       "rank_constraint": {
         "kind": "bring_in",
@@ -19856,7 +19851,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": 547,
       "rank_constraint": {
         "kind": "bring_in",
@@ -19910,7 +19905,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": 316,
       "rank_constraint": {
         "kind": "bring_in",
@@ -19977,7 +19972,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": 918,
       "rank_constraint": {
         "kind": "bring_in",
@@ -19999,8 +19994,8 @@
     },
     {
       "method": "lxr",
-      "valid": true,
-      "edit_distance": 3,
+      "valid": false,
+      "edit_distance": 5,
       "queries_used": 60,
       "target_rec": 2854,
       "rank_constraint": {
@@ -20033,14 +20028,13 @@
       "original_rec": 2722,
       "constraint_kind": "bring_in",
       "constraint_top_k": 1,
-      "constraint_item": 2854,
-      "hides_competitor": false
+      "constraint_item": 2854
     },
     {
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": 655,
       "rank_constraint": {
         "kind": "bring_in",
@@ -20084,7 +20078,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": 1236,
       "rank_constraint": {
         "kind": "bring_in",
@@ -20146,7 +20140,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": 2512,
       "rank_constraint": {
         "kind": "bring_in",
@@ -20182,7 +20176,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": 2758,
       "rank_constraint": {
         "kind": "bring_in",
@@ -20222,7 +20216,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": 1253,
       "rank_constraint": {
         "kind": "bring_in",
@@ -20270,7 +20264,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": 874,
       "rank_constraint": {
         "kind": "bring_in",
@@ -20317,7 +20311,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": 2680,
       "rank_constraint": {
         "kind": "bring_in",
@@ -20386,7 +20380,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": 508,
       "rank_constraint": {
         "kind": "bring_in",
@@ -20454,7 +20448,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": 3367,
       "rank_constraint": {
         "kind": "bring_in",
@@ -20515,7 +20509,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": 753,
       "rank_constraint": {
         "kind": "bring_in",
@@ -20564,7 +20558,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": 3236,
       "rank_constraint": {
         "kind": "bring_in",
@@ -20589,7 +20583,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": 1077,
       "rank_constraint": {
         "kind": "bring_in",
@@ -20631,7 +20625,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": 1139,
       "rank_constraint": {
         "kind": "bring_in",
@@ -20682,7 +20676,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": 1633,
       "rank_constraint": {
         "kind": "bring_in",
@@ -20721,7 +20715,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": 1693,
       "rank_constraint": {
         "kind": "bring_in",
@@ -20771,7 +20765,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": 1130,
       "rank_constraint": {
         "kind": "bring_in",
@@ -20801,7 +20795,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": 653,
       "rank_constraint": {
         "kind": "bring_in",
@@ -20865,7 +20859,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": 2424,
       "rank_constraint": {
         "kind": "bring_in",
@@ -20925,8 +20919,8 @@
     {
       "method": "lxr",
       "valid": true,
-      "edit_distance": 1,
-      "queries_used": 20,
+      "edit_distance": 3,
+      "queries_used": 36,
       "target_rec": 3114,
       "rank_constraint": {
         "kind": "bring_in",
@@ -20956,7 +20950,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": 955,
       "rank_constraint": {
         "kind": "bring_in",
@@ -20982,7 +20976,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": 2595,
       "rank_constraint": {
         "kind": "bring_in",
@@ -21032,9 +21026,9 @@
     },
     {
       "method": "lxr",
-      "valid": true,
+      "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": 1625,
       "rank_constraint": {
         "kind": "bring_in",
@@ -21077,14 +21071,13 @@
       "original_rec": 496,
       "constraint_kind": "bring_in",
       "constraint_top_k": 1,
-      "constraint_item": 1625,
-      "hides_competitor": false
+      "constraint_item": 1625
     },
     {
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": 3010,
       "rank_constraint": {
         "kind": "bring_in",
@@ -21127,7 +21120,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": 3281,
       "rank_constraint": {
         "kind": "bring_in",
@@ -21162,7 +21155,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": 128,
       "rank_constraint": {
         "kind": "bring_in",
@@ -21197,7 +21190,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": 432,
       "rank_constraint": {
         "kind": "bring_in",
@@ -21245,7 +21238,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": 399,
       "rank_constraint": {
         "kind": "bring_in",
@@ -21295,7 +21288,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": 768,
       "rank_constraint": {
         "kind": "bring_in",
@@ -21325,7 +21318,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": 773,
       "rank_constraint": {
         "kind": "bring_in",
@@ -21385,7 +21378,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": 1445,
       "rank_constraint": {
         "kind": "bring_in",
@@ -21417,7 +21410,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": 2184,
       "rank_constraint": {
         "kind": "bring_in",
@@ -21487,7 +21480,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": 669,
       "rank_constraint": {
         "kind": "bring_in",
@@ -21552,7 +21545,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": 589,
       "rank_constraint": {
         "kind": "bring_in",
@@ -21617,7 +21610,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": 1007,
       "rank_constraint": {
         "kind": "bring_in",
@@ -21676,7 +21669,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": 3022,
       "rank_constraint": {
         "kind": "bring_in",
@@ -21746,7 +21739,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": 3296,
       "rank_constraint": {
         "kind": "bring_in",
@@ -21806,7 +21799,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": 1703,
       "rank_constraint": {
         "kind": "bring_in",
@@ -21852,7 +21845,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": 3169,
       "rank_constraint": {
         "kind": "bring_in",
@@ -21899,7 +21892,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": 804,
       "rank_constraint": {
         "kind": "bring_in",
@@ -21935,7 +21928,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": 2735,
       "rank_constraint": {
         "kind": "bring_in",
@@ -21969,7 +21962,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": 2166,
       "rank_constraint": {
         "kind": "bring_in",
@@ -21993,7 +21986,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": 2540,
       "rank_constraint": {
         "kind": "bring_in",
@@ -22030,7 +22023,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": 11,
       "rank_constraint": {
         "kind": "bring_in",
@@ -22057,7 +22050,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": 11,
       "rank_constraint": {
         "kind": "bring_in",
@@ -22087,7 +22080,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": 3350,
       "rank_constraint": {
         "kind": "bring_in",
@@ -22134,7 +22127,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": 2798,
       "rank_constraint": {
         "kind": "bring_in",
@@ -22205,7 +22198,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": 1307,
       "rank_constraint": {
         "kind": "bring_in",
@@ -22275,7 +22268,7 @@
       "method": "lxr",
       "valid": true,
       "edit_distance": 4,
-      "queries_used": 80,
+      "queries_used": 48,
       "target_rec": 2552,
       "rank_constraint": {
         "kind": "bring_in",
@@ -22302,7 +22295,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": 3271,
       "rank_constraint": {
         "kind": "bring_in",
@@ -22360,8 +22353,8 @@
     },
     {
       "method": "lxr",
-      "valid": true,
-      "edit_distance": 3,
+      "valid": false,
+      "edit_distance": 5,
       "queries_used": 60,
       "target_rec": 1931,
       "rank_constraint": {
@@ -22379,14 +22372,13 @@
       "original_rec": 1100,
       "constraint_kind": "bring_in",
       "constraint_top_k": 1,
-      "constraint_item": 1931,
-      "hides_competitor": false
+      "constraint_item": 1931
     },
     {
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": 850,
       "rank_constraint": {
         "kind": "bring_in",
@@ -22438,7 +22430,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": 1784,
       "rank_constraint": {
         "kind": "bring_in",
@@ -22507,7 +22499,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": 2222,
       "rank_constraint": {
         "kind": "bring_in",
@@ -22578,7 +22570,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": 1902,
       "rank_constraint": {
         "kind": "bring_in",
@@ -22647,7 +22639,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": 1801,
       "rank_constraint": {
         "kind": "bring_in",
@@ -22693,7 +22685,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": 11,
       "rank_constraint": {
         "kind": "bring_in",
@@ -22757,9 +22749,9 @@
     },
     {
       "method": "lxr",
-      "valid": true,
+      "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": 2170,
       "rank_constraint": {
         "kind": "bring_in",
@@ -22785,14 +22777,13 @@
       "original_rec": 1009,
       "constraint_kind": "bring_in",
       "constraint_top_k": 1,
-      "constraint_item": 2170,
-      "hides_competitor": false
+      "constraint_item": 2170
     },
     {
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": 1001,
       "rank_constraint": {
         "kind": "bring_in",
@@ -22862,7 +22853,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": 955,
       "rank_constraint": {
         "kind": "bring_in",
@@ -22930,7 +22921,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": 2377,
       "rank_constraint": {
         "kind": "bring_in",
@@ -22965,8 +22956,8 @@
     },
     {
       "method": "lxr",
-      "valid": true,
-      "edit_distance": 3,
+      "valid": false,
+      "edit_distance": 5,
       "queries_used": 60,
       "target_rec": 1897,
       "rank_constraint": {
@@ -23003,14 +22994,13 @@
       "original_rec": 105,
       "constraint_kind": "bring_in",
       "constraint_top_k": 1,
-      "constraint_item": 1897,
-      "hides_competitor": false
+      "constraint_item": 1897
     },
     {
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": 3114,
       "rank_constraint": {
         "kind": "bring_in",
@@ -23040,7 +23030,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": 768,
       "rank_constraint": {
         "kind": "bring_in",
@@ -23087,7 +23077,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": 1812,
       "rank_constraint": {
         "kind": "bring_in",
@@ -23111,9 +23101,9 @@
     },
     {
       "method": "lxr",
-      "valid": false,
-      "edit_distance": 5,
-      "queries_used": 100,
+      "valid": true,
+      "edit_distance": 4,
+      "queries_used": 48,
       "target_rec": 1029,
       "rank_constraint": {
         "kind": "bring_in",
@@ -23132,13 +23122,14 @@
       "original_rec": 1046,
       "constraint_kind": "bring_in",
       "constraint_top_k": 1,
-      "constraint_item": 1029
+      "constraint_item": 1029,
+      "hides_competitor": false
     },
     {
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": 1859,
       "rank_constraint": {
         "kind": "bring_in",
@@ -23180,7 +23171,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": 778,
       "rank_constraint": {
         "kind": "bring_in",
@@ -23227,7 +23218,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": 333,
       "rank_constraint": {
         "kind": "bring_in",
@@ -23273,7 +23264,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": 2937,
       "rank_constraint": {
         "kind": "bring_in",
@@ -23310,7 +23301,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": 3201,
       "rank_constraint": {
         "kind": "bring_in",
@@ -23378,7 +23369,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": 2254,
       "rank_constraint": {
         "kind": "bring_in",

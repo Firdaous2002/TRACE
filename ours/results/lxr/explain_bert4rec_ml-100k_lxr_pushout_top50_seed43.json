@@ -1,18 +1,18 @@
 {
   "metrics": {
-    "queries": 94.12,
-    "hamming_mean": 3.4193548387096775,
-    "hamming_std": 1.3466212648992057,
-    "delta_nll": 0.8005322410214332,
-    "validity_rate": 0.186,
-    "validity": 0.186,
-    "time_seconds": 138.9295780658722
+    "queries": 56.856,
+    "hamming_mean": 3.276315789473684,
+    "hamming_std": 1.3038272024931903,
+    "delta_nll": 0.8491218466507761,
+    "validity_rate": 0.152,
+    "validity": 0.152,
+    "time_seconds": 77.76319336891174
   },
   "per_user": [
     {
       "method": "lxr",
-      "valid": true,
-      "edit_distance": 3,
+      "valid": false,
+      "edit_distance": 5,
       "queries_used": 60,
       "target_rec": null,
       "rank_constraint": {
@@ -33,7 +33,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": null,
       "rank_constraint": {
         "kind": "push_out",
@@ -53,7 +53,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": null,
       "rank_constraint": {
         "kind": "push_out",
@@ -73,7 +73,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": null,
       "rank_constraint": {
         "kind": "push_out",
@@ -93,7 +93,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": null,
       "rank_constraint": {
         "kind": "push_out",
@@ -113,7 +113,7 @@
       "method": "lxr",
       "valid": true,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": null,
       "rank_constraint": {
         "kind": "push_out",
@@ -133,7 +133,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": null,
       "rank_constraint": {
         "kind": "push_out",
@@ -153,7 +153,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": null,
       "rank_constraint": {
         "kind": "push_out",
@@ -173,7 +173,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": null,
       "rank_constraint": {
         "kind": "push_out",
@@ -193,7 +193,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": null,
       "rank_constraint": {
         "kind": "push_out",
@@ -213,7 +213,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": null,
       "rank_constraint": {
         "kind": "push_out",
@@ -233,7 +233,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": null,
       "rank_constraint": {
         "kind": "push_out",
@@ -253,7 +253,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": null,
       "rank_constraint": {
         "kind": "push_out",
@@ -273,7 +273,7 @@
       "method": "lxr",
       "valid": true,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": null,
       "rank_constraint": {
         "kind": "push_out",
@@ -293,7 +293,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": null,
       "rank_constraint": {
         "kind": "push_out",
@@ -313,7 +313,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": null,
       "rank_constraint": {
         "kind": "push_out",
@@ -333,7 +333,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": null,
       "rank_constraint": {
         "kind": "push_out",
@@ -353,7 +353,7 @@
       "method": "lxr",
       "valid": true,
       "edit_distance": 2,
-      "queries_used": 40,
+      "queries_used": 24,
       "target_rec": null,
       "rank_constraint": {
         "kind": "push_out",
@@ -373,7 +373,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": null,
       "rank_constraint": {
         "kind": "push_out",
@@ -393,7 +393,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": null,
       "rank_constraint": {
         "kind": "push_out",
@@ -413,7 +413,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": null,
       "rank_constraint": {
         "kind": "push_out",
@@ -433,7 +433,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": null,
       "rank_constraint": {
         "kind": "push_out",
@@ -453,7 +453,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": null,
       "rank_constraint": {
         "kind": "push_out",
@@ -473,7 +473,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": null,
       "rank_constraint": {
         "kind": "push_out",
@@ -493,7 +493,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": null,
       "rank_constraint": {
         "kind": "push_out",
@@ -513,7 +513,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": null,
       "rank_constraint": {
         "kind": "push_out",
@@ -533,7 +533,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": null,
       "rank_constraint": {
         "kind": "push_out",
@@ -553,7 +553,7 @@
       "method": "lxr",
       "valid": true,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": null,
       "rank_constraint": {
         "kind": "push_out",
@@ -573,7 +573,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": null,
       "rank_constraint": {
         "kind": "push_out",
@@ -593,7 +593,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": null,
       "rank_constraint": {
         "kind": "push_out",
@@ -613,7 +613,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": null,
       "rank_constraint": {
         "kind": "push_out",
@@ -633,7 +633,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": null,
       "rank_constraint": {
         "kind": "push_out",
@@ -653,7 +653,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": null,
       "rank_constraint": {
         "kind": "push_out",
@@ -673,7 +673,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": null,
       "rank_constraint": {
         "kind": "push_out",
@@ -693,7 +693,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": null,
       "rank_constraint": {
         "kind": "push_out",
@@ -713,7 +713,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": null,
       "rank_constraint": {
         "kind": "push_out",
@@ -733,7 +733,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": null,
       "rank_constraint": {
         "kind": "push_out",
@@ -753,7 +753,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": null,
       "rank_constraint": {
         "kind": "push_out",
@@ -773,7 +773,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": null,
       "rank_constraint": {
         "kind": "push_out",
@@ -793,7 +793,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": null,
       "rank_constraint": {
         "kind": "push_out",
@@ -813,7 +813,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": null,
       "rank_constraint": {
         "kind": "push_out",
@@ -833,7 +833,7 @@
       "method": "lxr",
       "valid": true,
       "edit_distance": 1,
-      "queries_used": 20,
+      "queries_used": 12,
       "target_rec": null,
       "rank_constraint": {
         "kind": "push_out",
@@ -853,7 +853,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": null,
       "rank_constraint": {
         "kind": "push_out",
@@ -872,8 +872,8 @@
     {
       "method": "lxr",
       "valid": true,
-      "edit_distance": 4,
-      "queries_used": 80,
+      "edit_distance": 3,
+      "queries_used": 36,
       "target_rec": null,
       "rank_constraint": {
         "kind": "push_out",
@@ -893,7 +893,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": null,
       "rank_constraint": {
         "kind": "push_out",
@@ -913,7 +913,7 @@
       "method": "lxr",
       "valid": true,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": null,
       "rank_constraint": {
         "kind": "push_out",
@@ -933,7 +933,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": null,
       "rank_constraint": {
         "kind": "push_out",
@@ -953,7 +953,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": null,
       "rank_constraint": {
         "kind": "push_out",
@@ -973,7 +973,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": null,
       "rank_constraint": {
         "kind": "push_out",
@@ -991,9 +991,9 @@
     },
     {
       "method": "lxr",
-      "valid": false,
+      "valid": true,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": null,
       "rank_constraint": {
         "kind": "push_out",
@@ -1013,7 +1013,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": null,
       "rank_constraint": {
         "kind": "push_out",
@@ -1033,7 +1033,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": null,
       "rank_constraint": {
         "kind": "push_out",
@@ -1053,7 +1053,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": null,
       "rank_constraint": {
         "kind": "push_out",
@@ -1073,7 +1073,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": null,
       "rank_constraint": {
         "kind": "push_out",
@@ -1093,7 +1093,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": null,
       "rank_constraint": {
         "kind": "push_out",
@@ -1113,7 +1113,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": null,
       "rank_constraint": {
         "kind": "push_out",
@@ -1133,7 +1133,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": null,
       "rank_constraint": {
         "kind": "push_out",
@@ -1153,7 +1153,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": null,
       "rank_constraint": {
         "kind": "push_out",
@@ -1171,9 +1171,9 @@
     },
     {
       "method": "lxr",
-      "valid": true,
-      "edit_distance": 4,
-      "queries_used": 80,
+      "valid": false,
+      "edit_distance": 5,
+      "queries_used": 60,
       "target_rec": null,
       "rank_constraint": {
         "kind": "push_out",
@@ -1193,7 +1193,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": null,
       "rank_constraint": {
         "kind": "push_out",
@@ -1213,7 +1213,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": null,
       "rank_constraint": {
         "kind": "push_out",
@@ -1233,7 +1233,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": null,
       "rank_constraint": {
         "kind": "push_out",
@@ -1253,7 +1253,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": null,
       "rank_constraint": {
         "kind": "push_out",
@@ -1273,7 +1273,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": null,
       "rank_constraint": {
         "kind": "push_out",
@@ -1293,7 +1293,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": null,
       "rank_constraint": {
         "kind": "push_out",
@@ -1312,8 +1312,8 @@
     {
       "method": "lxr",
       "valid": true,
-      "edit_distance": 1,
-      "queries_used": 20,
+      "edit_distance": 2,
+      "queries_used": 24,
       "target_rec": null,
       "rank_constraint": {
         "kind": "push_out",
@@ -1333,7 +1333,7 @@
       "method": "lxr",
       "valid": true,
       "edit_distance": 3,
-      "queries_used": 60,
+      "queries_used": 36,
       "target_rec": null,
       "rank_constraint": {
         "kind": "push_out",
@@ -1353,7 +1353,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": null,
       "rank_constraint": {
         "kind": "push_out",
@@ -1373,7 +1373,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": null,
       "rank_constraint": {
         "kind": "push_out",
@@ -1393,7 +1393,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": null,
       "rank_constraint": {
         "kind": "push_out",
@@ -1413,7 +1413,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": null,
       "rank_constraint": {
         "kind": "push_out",
@@ -1433,7 +1433,7 @@
       "method": "lxr",
       "valid": true,
       "edit_distance": 4,
-      "queries_used": 80,
+      "queries_used": 48,
       "target_rec": null,
       "rank_constraint": {
         "kind": "push_out",
@@ -1453,7 +1453,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": null,
       "rank_constraint": {
         "kind": "push_out",
@@ -1473,7 +1473,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": null,
       "rank_constraint": {
         "kind": "push_out",
@@ -1493,7 +1493,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": null,
       "rank_constraint": {
         "kind": "push_out",
@@ -1513,7 +1513,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": null,
       "rank_constraint": {
         "kind": "push_out",
@@ -1533,7 +1533,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": null,
       "rank_constraint": {
         "kind": "push_out",
@@ -1553,7 +1553,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": null,
       "rank_constraint": {
         "kind": "push_out",
@@ -1573,7 +1573,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": null,
       "rank_constraint": {
         "kind": "push_out",
@@ -1593,7 +1593,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": null,
       "rank_constraint": {
         "kind": "push_out",
@@ -1611,8 +1611,8 @@
     },
     {
       "method": "lxr",
-      "valid": true,
-      "edit_distance": 3,
+      "valid": false,
+      "edit_distance": 5,
       "queries_used": 60,
       "target_rec": null,
       "rank_constraint": {
@@ -1633,7 +1633,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": null,
       "rank_constraint": {
         "kind": "push_out",
@@ -1653,7 +1653,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": null,
       "rank_constraint": {
         "kind": "push_out",
@@ -1671,9 +1671,9 @@
     },
     {
       "method": "lxr",
-      "valid": true,
-      "edit_distance": 4,
-      "queries_used": 80,
+      "valid": false,
+      "edit_distance": 5,
+      "queries_used": 60,
       "target_rec": null,
       "rank_constraint": {
         "kind": "push_out",
@@ -1691,9 +1691,9 @@
     },
     {
       "method": "lxr",
-      "valid": false,
-      "edit_distance": 5,
-      "queries_used": 100,
+      "valid": true,
+      "edit_distance": 4,
+      "queries_used": 48,
       "target_rec": null,
       "rank_constraint": {
         "kind": "push_out",
@@ -1713,7 +1713,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": null,
       "rank_constraint": {
         "kind": "push_out",
@@ -1733,7 +1733,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": null,
       "rank_constraint": {
         "kind": "push_out",
@@ -1753,7 +1753,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": null,
       "rank_constraint": {
         "kind": "push_out",
@@ -1773,7 +1773,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": null,
       "rank_constraint": {
         "kind": "push_out",
@@ -1793,7 +1793,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": null,
       "rank_constraint": {
         "kind": "push_out",
@@ -1813,7 +1813,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": null,
       "rank_constraint": {
         "kind": "push_out",
@@ -1833,7 +1833,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": null,
       "rank_constraint": {
         "kind": "push_out",
@@ -1853,7 +1853,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": null,
       "rank_constraint": {
         "kind": "push_out",
@@ -1873,7 +1873,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": null,
       "rank_constraint": {
         "kind": "push_out",
@@ -1891,9 +1891,9 @@
     },
     {
       "method": "lxr",
-      "valid": false,
+      "valid": true,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": null,
       "rank_constraint": {
         "kind": "push_out",
@@ -1913,7 +1913,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": null,
       "rank_constraint": {
         "kind": "push_out",
@@ -1933,7 +1933,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": null,
       "rank_constraint": {
         "kind": "push_out",
@@ -1953,7 +1953,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": null,
       "rank_constraint": {
         "kind": "push_out",
@@ -1973,7 +1973,7 @@
       "method": "lxr",
       "valid": true,
       "edit_distance": 2,
-      "queries_used": 40,
+      "queries_used": 24,
       "target_rec": null,
       "rank_constraint": {
         "kind": "push_out",
@@ -1993,7 +1993,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": null,
       "rank_constraint": {
         "kind": "push_out",
@@ -2013,7 +2013,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": null,
       "rank_constraint": {
         "kind": "push_out",
@@ -2033,7 +2033,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": null,
       "rank_constraint": {
         "kind": "push_out",
@@ -2051,9 +2051,9 @@
     },
     {
       "method": "lxr",
-      "valid": false,
-      "edit_distance": 5,
-      "queries_used": 100,
+      "valid": true,
+      "edit_distance": 3,
+      "queries_used": 36,
       "target_rec": null,
       "rank_constraint": {
         "kind": "push_out",
@@ -2073,7 +2073,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": null,
       "rank_constraint": {
         "kind": "push_out",
@@ -2093,7 +2093,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": null,
       "rank_constraint": {
         "kind": "push_out",
@@ -2113,7 +2113,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": null,
       "rank_constraint": {
         "kind": "push_out",
@@ -2133,7 +2133,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": null,
       "rank_constraint": {
         "kind": "push_out",
@@ -2153,7 +2153,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": null,
       "rank_constraint": {
         "kind": "push_out",
@@ -2173,7 +2173,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": null,
       "rank_constraint": {
         "kind": "push_out",
@@ -2193,7 +2193,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": null,
       "rank_constraint": {
         "kind": "push_out",
@@ -2213,7 +2213,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": null,
       "rank_constraint": {
         "kind": "push_out",
@@ -2233,7 +2233,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": null,
       "rank_constraint": {
         "kind": "push_out",
@@ -2253,7 +2253,7 @@
       "method": "lxr",
       "valid": true,
       "edit_distance": 3,
-      "queries_used": 60,
+      "queries_used": 36,
       "target_rec": null,
       "rank_constraint": {
         "kind": "push_out",
@@ -2273,7 +2273,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": null,
       "rank_constraint": {
         "kind": "push_out",
@@ -2293,7 +2293,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": null,
       "rank_constraint": {
         "kind": "push_out",
@@ -2313,7 +2313,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": null,
       "rank_constraint": {
         "kind": "push_out",
@@ -2333,7 +2333,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": null,
       "rank_constraint": {
         "kind": "push_out",
@@ -2353,7 +2353,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": null,
       "rank_constraint": {
         "kind": "push_out",
@@ -2373,7 +2373,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": null,
       "rank_constraint": {
         "kind": "push_out",
@@ -2393,7 +2393,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": null,
       "rank_constraint": {
         "kind": "push_out",
@@ -2413,7 +2413,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": null,
       "rank_constraint": {
         "kind": "push_out",
@@ -2433,7 +2433,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": null,
       "rank_constraint": {
         "kind": "push_out",
@@ -2453,7 +2453,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": null,
       "rank_constraint": {
         "kind": "push_out",
@@ -2473,7 +2473,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": null,
       "rank_constraint": {
         "kind": "push_out",
@@ -2493,7 +2493,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": null,
       "rank_constraint": {
         "kind": "push_out",
@@ -2513,7 +2513,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": null,
       "rank_constraint": {
         "kind": "push_out",
@@ -2533,7 +2533,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": null,
       "rank_constraint": {
         "kind": "push_out",
@@ -2553,7 +2553,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": null,
       "rank_constraint": {
         "kind": "push_out",
@@ -2573,7 +2573,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": null,
       "rank_constraint": {
         "kind": "push_out",
@@ -2593,7 +2593,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": null,
       "rank_constraint": {
         "kind": "push_out",
@@ -2613,7 +2613,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": null,
       "rank_constraint": {
         "kind": "push_out",
@@ -2633,7 +2633,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": null,
       "rank_constraint": {
         "kind": "push_out",
@@ -2651,9 +2651,9 @@
     },
     {
       "method": "lxr",
-      "valid": true,
-      "edit_distance": 1,
-      "queries_used": 20,
+      "valid": false,
+      "edit_distance": 5,
+      "queries_used": 60,
       "target_rec": null,
       "rank_constraint": {
         "kind": "push_out",
@@ -2673,7 +2673,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": null,
       "rank_constraint": {
         "kind": "push_out",
@@ -2693,7 +2693,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": null,
       "rank_constraint": {
         "kind": "push_out",
@@ -2713,7 +2713,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": null,
       "rank_constraint": {
         "kind": "push_out",
@@ -2733,7 +2733,7 @@
       "method": "lxr",
       "valid": true,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": null,
       "rank_constraint": {
         "kind": "push_out",
@@ -2753,7 +2753,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": null,
       "rank_constraint": {
         "kind": "push_out",
@@ -2773,7 +2773,7 @@
       "method": "lxr",
       "valid": true,
       "edit_distance": 1,
-      "queries_used": 20,
+      "queries_used": 12,
       "target_rec": null,
       "rank_constraint": {
         "kind": "push_out",
@@ -2791,9 +2791,9 @@
     },
     {
       "method": "lxr",
-      "valid": true,
-      "edit_distance": 2,
-      "queries_used": 40,
+      "valid": false,
+      "edit_distance": 5,
+      "queries_used": 60,
       "target_rec": null,
       "rank_constraint": {
         "kind": "push_out",
@@ -2813,7 +2813,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": null,
       "rank_constraint": {
         "kind": "push_out",
@@ -2833,7 +2833,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": null,
       "rank_constraint": {
         "kind": "push_out",
@@ -2853,7 +2853,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": null,
       "rank_constraint": {
         "kind": "push_out",
@@ -2873,7 +2873,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": null,
       "rank_constraint": {
         "kind": "push_out",
@@ -2893,7 +2893,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": null,
       "rank_constraint": {
         "kind": "push_out",
@@ -2913,7 +2913,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": null,
       "rank_constraint": {
         "kind": "push_out",
@@ -2933,7 +2933,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": null,
       "rank_constraint": {
         "kind": "push_out",
@@ -2953,7 +2953,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": null,
       "rank_constraint": {
         "kind": "push_out",
@@ -2973,7 +2973,7 @@
       "method": "lxr",
       "valid": true,
       "edit_distance": 4,
-      "queries_used": 80,
+      "queries_used": 48,
       "target_rec": null,
       "rank_constraint": {
         "kind": "push_out",
@@ -2993,7 +2993,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": null,
       "rank_constraint": {
         "kind": "push_out",
@@ -3013,7 +3013,7 @@
       "method": "lxr",
       "valid": true,
       "edit_distance": 3,
-      "queries_used": 60,
+      "queries_used": 36,
       "target_rec": null,
       "rank_constraint": {
         "kind": "push_out",
@@ -3033,7 +3033,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": null,
       "rank_constraint": {
         "kind": "push_out",
@@ -3053,7 +3053,7 @@
       "method": "lxr",
       "valid": true,
       "edit_distance": 2,
-      "queries_used": 40,
+      "queries_used": 24,
       "target_rec": null,
       "rank_constraint": {
         "kind": "push_out",
@@ -3073,7 +3073,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": null,
       "rank_constraint": {
         "kind": "push_out",
@@ -3093,7 +3093,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": null,
       "rank_constraint": {
         "kind": "push_out",
@@ -3113,7 +3113,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": null,
       "rank_constraint": {
         "kind": "push_out",
@@ -3132,8 +3132,8 @@
     {
       "method": "lxr",
       "valid": true,
-      "edit_distance": 5,
-      "queries_used": 100,
+      "edit_distance": 4,
+      "queries_used": 48,
       "target_rec": null,
       "rank_constraint": {
         "kind": "push_out",
@@ -3151,9 +3151,9 @@
     },
     {
       "method": "lxr",
-      "valid": false,
-      "edit_distance": 5,
-      "queries_used": 100,
+      "valid": true,
+      "edit_distance": 2,
+      "queries_used": 24,
       "target_rec": null,
       "rank_constraint": {
         "kind": "push_out",
@@ -3173,7 +3173,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": null,
       "rank_constraint": {
         "kind": "push_out",
@@ -3193,7 +3193,7 @@
       "method": "lxr",
       "valid": true,
       "edit_distance": 4,
-      "queries_used": 80,
+      "queries_used": 48,
       "target_rec": null,
       "rank_constraint": {
         "kind": "push_out",
@@ -3211,9 +3211,9 @@
     },
     {
       "method": "lxr",
-      "valid": true,
+      "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": null,
       "rank_constraint": {
         "kind": "push_out",
@@ -3233,7 +3233,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": null,
       "rank_constraint": {
         "kind": "push_out",
@@ -3252,8 +3252,8 @@
     {
       "method": "lxr",
       "valid": true,
-      "edit_distance": 5,
-      "queries_used": 100,
+      "edit_distance": 3,
+      "queries_used": 36,
       "target_rec": null,
       "rank_constraint": {
         "kind": "push_out",
@@ -3273,7 +3273,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": null,
       "rank_constraint": {
         "kind": "push_out",
@@ -3293,7 +3293,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": null,
       "rank_constraint": {
         "kind": "push_out",
@@ -3313,7 +3313,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": null,
       "rank_constraint": {
         "kind": "push_out",
@@ -3333,7 +3333,7 @@
       "method": "lxr",
       "valid": true,
       "edit_distance": 2,
-      "queries_used": 40,
+      "queries_used": 24,
       "target_rec": null,
       "rank_constraint": {
         "kind": "push_out",
@@ -3353,7 +3353,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": null,
       "rank_constraint": {
         "kind": "push_out",
@@ -3373,7 +3373,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": null,
       "rank_constraint": {
         "kind": "push_out",
@@ -3393,7 +3393,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": null,
       "rank_constraint": {
         "kind": "push_out",
@@ -3413,7 +3413,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": null,
       "rank_constraint": {
         "kind": "push_out",
@@ -3433,7 +3433,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": null,
       "rank_constraint": {
         "kind": "push_out",
@@ -3453,7 +3453,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": null,
       "rank_constraint": {
         "kind": "push_out",
@@ -3473,7 +3473,7 @@
       "method": "lxr",
       "valid": true,
       "edit_distance": 2,
-      "queries_used": 40,
+      "queries_used": 24,
       "target_rec": null,
       "rank_constraint": {
         "kind": "push_out",
@@ -3493,7 +3493,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": null,
       "rank_constraint": {
         "kind": "push_out",
@@ -3513,7 +3513,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": null,
       "rank_constraint": {
         "kind": "push_out",
@@ -3531,9 +3531,9 @@
     },
     {
       "method": "lxr",
-      "valid": false,
-      "edit_distance": 5,
-      "queries_used": 100,
+      "valid": true,
+      "edit_distance": 3,
+      "queries_used": 36,
       "target_rec": null,
       "rank_constraint": {
         "kind": "push_out",
@@ -3553,7 +3553,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": null,
       "rank_constraint": {
         "kind": "push_out",
@@ -3573,7 +3573,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": null,
       "rank_constraint": {
         "kind": "push_out",
@@ -3593,7 +3593,7 @@
       "method": "lxr",
       "valid": true,
       "edit_distance": 4,
-      "queries_used": 80,
+      "queries_used": 48,
       "target_rec": null,
       "rank_constraint": {
         "kind": "push_out",
@@ -3611,9 +3611,9 @@
     },
     {
       "method": "lxr",
-      "valid": true,
+      "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": null,
       "rank_constraint": {
         "kind": "push_out",
@@ -3633,7 +3633,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": null,
       "rank_constraint": {
         "kind": "push_out",
@@ -3653,7 +3653,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": null,
       "rank_constraint": {
         "kind": "push_out",
@@ -3673,7 +3673,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": null,
       "rank_constraint": {
         "kind": "push_out",
@@ -3693,7 +3693,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": null,
       "rank_constraint": {
         "kind": "push_out",
@@ -3713,7 +3713,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": null,
       "rank_constraint": {
         "kind": "push_out",
@@ -3733,7 +3733,7 @@
       "method": "lxr",
       "valid": true,
       "edit_distance": 1,
-      "queries_used": 20,
+      "queries_used": 12,
       "target_rec": null,
       "rank_constraint": {
         "kind": "push_out",
@@ -3753,7 +3753,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": null,
       "rank_constraint": {
         "kind": "push_out",
@@ -3773,7 +3773,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": null,
       "rank_constraint": {
         "kind": "push_out",
@@ -3792,8 +3792,8 @@
     {
       "method": "lxr",
       "valid": true,
-      "edit_distance": 2,
-      "queries_used": 40,
+      "edit_distance": 4,
+      "queries_used": 48,
       "target_rec": null,
       "rank_constraint": {
         "kind": "push_out",
@@ -3813,7 +3813,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": null,
       "rank_constraint": {
         "kind": "push_out",
@@ -3833,7 +3833,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": null,
       "rank_constraint": {
         "kind": "push_out",
@@ -3853,7 +3853,7 @@
       "method": "lxr",
       "valid": true,
       "edit_distance": 4,
-      "queries_used": 80,
+      "queries_used": 48,
       "target_rec": null,
       "rank_constraint": {
         "kind": "push_out",
@@ -3873,7 +3873,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": null,
       "rank_constraint": {
         "kind": "push_out",
@@ -3893,7 +3893,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": null,
       "rank_constraint": {
         "kind": "push_out",
@@ -3913,7 +3913,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": null,
       "rank_constraint": {
         "kind": "push_out",
@@ -3933,7 +3933,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": null,
       "rank_constraint": {
         "kind": "push_out",
@@ -3953,7 +3953,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": null,
       "rank_constraint": {
         "kind": "push_out",
@@ -3973,7 +3973,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": null,
       "rank_constraint": {
         "kind": "push_out",
@@ -3993,7 +3993,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": null,
       "rank_constraint": {
         "kind": "push_out",
@@ -4011,9 +4011,9 @@
     },
     {
       "method": "lxr",
-      "valid": true,
-      "edit_distance": 4,
-      "queries_used": 80,
+      "valid": false,
+      "edit_distance": 5,
+      "queries_used": 60,
       "target_rec": null,
       "rank_constraint": {
         "kind": "push_out",
@@ -4033,7 +4033,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": null,
       "rank_constraint": {
         "kind": "push_out",
@@ -4053,7 +4053,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": null,
       "rank_constraint": {
         "kind": "push_out",
@@ -4073,7 +4073,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": null,
       "rank_constraint": {
         "kind": "push_out",
@@ -4093,7 +4093,7 @@
       "method": "lxr",
       "valid": true,
       "edit_distance": 3,
-      "queries_used": 60,
+      "queries_used": 36,
       "target_rec": null,
       "rank_constraint": {
         "kind": "push_out",
@@ -4113,7 +4113,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": null,
       "rank_constraint": {
         "kind": "push_out",
@@ -4133,7 +4133,7 @@
       "method": "lxr",
       "valid": true,
       "edit_distance": 1,
-      "queries_used": 20,
+      "queries_used": 12,
       "target_rec": null,
       "rank_constraint": {
         "kind": "push_out",
@@ -4153,7 +4153,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": null,
       "rank_constraint": {
         "kind": "push_out",
@@ -4173,7 +4173,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": null,
       "rank_constraint": {
         "kind": "push_out",
@@ -4193,7 +4193,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": null,
       "rank_constraint": {
         "kind": "push_out",
@@ -4213,7 +4213,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": null,
       "rank_constraint": {
         "kind": "push_out",
@@ -4233,7 +4233,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": null,
       "rank_constraint": {
         "kind": "push_out",
@@ -4251,9 +4251,9 @@
     },
     {
       "method": "lxr",
-      "valid": true,
-      "edit_distance": 4,
-      "queries_used": 80,
+      "valid": false,
+      "edit_distance": 5,
+      "queries_used": 60,
       "target_rec": null,
       "rank_constraint": {
         "kind": "push_out",
@@ -4273,7 +4273,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": null,
       "rank_constraint": {
         "kind": "push_out",
@@ -4293,7 +4293,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": null,
       "rank_constraint": {
         "kind": "push_out",
@@ -4313,7 +4313,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": null,
       "rank_constraint": {
         "kind": "push_out",
@@ -4333,7 +4333,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": null,
       "rank_constraint": {
         "kind": "push_out",
@@ -4353,7 +4353,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": null,
       "rank_constraint": {
         "kind": "push_out",
@@ -4373,7 +4373,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": null,
       "rank_constraint": {
         "kind": "push_out",
@@ -4393,7 +4393,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": null,
       "rank_constraint": {
         "kind": "push_out",
@@ -4411,9 +4411,9 @@
     },
     {
       "method": "lxr",
-      "valid": true,
-      "edit_distance": 1,
-      "queries_used": 20,
+      "valid": false,
+      "edit_distance": 5,
+      "queries_used": 60,
       "target_rec": null,
       "rank_constraint": {
         "kind": "push_out",
@@ -4433,7 +4433,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": null,
       "rank_constraint": {
         "kind": "push_out",
@@ -4453,7 +4453,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": null,
       "rank_constraint": {
         "kind": "push_out",
@@ -4473,7 +4473,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": null,
       "rank_constraint": {
         "kind": "push_out",
@@ -4493,7 +4493,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": null,
       "rank_constraint": {
         "kind": "push_out",
@@ -4513,7 +4513,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": null,
       "rank_constraint": {
         "kind": "push_out",
@@ -4533,7 +4533,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": null,
       "rank_constraint": {
         "kind": "push_out",
@@ -4553,7 +4553,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": null,
       "rank_constraint": {
         "kind": "push_out",
@@ -4573,7 +4573,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": null,
       "rank_constraint": {
         "kind": "push_out",
@@ -4593,7 +4593,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": null,
       "rank_constraint": {
         "kind": "push_out",
@@ -4613,7 +4613,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": null,
       "rank_constraint": {
         "kind": "push_out",
@@ -4633,7 +4633,7 @@
       "method": "lxr",
       "valid": true,
       "edit_distance": 2,
-      "queries_used": 40,
+      "queries_used": 24,
       "target_rec": null,
       "rank_constraint": {
         "kind": "push_out",
@@ -4653,7 +4653,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": null,
       "rank_constraint": {
         "kind": "push_out",
@@ -4673,7 +4673,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": null,
       "rank_constraint": {
         "kind": "push_out",
@@ -4693,7 +4693,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": null,
       "rank_constraint": {
         "kind": "push_out",
@@ -4713,7 +4713,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": null,
       "rank_constraint": {
         "kind": "push_out",
@@ -4733,7 +4733,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": null,
       "rank_constraint": {
         "kind": "push_out",
@@ -4753,7 +4753,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": null,
       "rank_constraint": {
         "kind": "push_out",
@@ -4773,7 +4773,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": null,
       "rank_constraint": {
         "kind": "push_out",
@@ -4791,8 +4791,8 @@
     },
     {
       "method": "lxr",
-      "valid": true,
-      "edit_distance": 3,
+      "valid": false,
+      "edit_distance": 5,
       "queries_used": 60,
       "target_rec": null,
       "rank_constraint": {
@@ -4813,7 +4813,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": null,
       "rank_constraint": {
         "kind": "push_out",
@@ -4833,7 +4833,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": null,
       "rank_constraint": {
         "kind": "push_out",
@@ -4853,7 +4853,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": null,
       "rank_constraint": {
         "kind": "push_out",
@@ -4873,7 +4873,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": null,
       "rank_constraint": {
         "kind": "push_out",
@@ -4893,7 +4893,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": null,
       "rank_constraint": {
         "kind": "push_out",
@@ -4913,7 +4913,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": null,
       "rank_constraint": {
         "kind": "push_out",
@@ -4933,7 +4933,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": null,
       "rank_constraint": {
         "kind": "push_out",
@@ -4953,7 +4953,7 @@
       "method": "lxr",
       "valid": true,
       "edit_distance": 4,
-      "queries_used": 80,
+      "queries_used": 48,
       "target_rec": null,
       "rank_constraint": {
         "kind": "push_out",
@@ -4973,7 +4973,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": null,
       "rank_constraint": {
         "kind": "push_out",
@@ -4993,7 +4993,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": null,
       "rank_constraint": {
         "kind": "push_out",
@@ -5013,7 +5013,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": null,
       "rank_constraint": {
         "kind": "push_out",
@@ -5033,7 +5033,7 @@
       "method": "lxr",
       "valid": true,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": null,
       "rank_constraint": {
         "kind": "push_out",
@@ -5051,9 +5051,9 @@
     },
     {
       "method": "lxr",
-      "valid": true,
+      "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": null,
       "rank_constraint": {
         "kind": "push_out",
@@ -5073,7 +5073,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": null,
       "rank_constraint": {
         "kind": "push_out",
@@ -5093,7 +5093,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": null,
       "rank_constraint": {
         "kind": "push_out",
@@ -5113,7 +5113,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": null,
       "rank_constraint": {
         "kind": "push_out",
@@ -5133,7 +5133,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": null,
       "rank_constraint": {
         "kind": "push_out",
@@ -5153,7 +5153,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": null,
       "rank_constraint": {
         "kind": "push_out",
@@ -5173,7 +5173,7 @@
       "method": "lxr",
       "valid": true,
       "edit_distance": 3,
-      "queries_used": 60,
+      "queries_used": 36,
       "target_rec": null,
       "rank_constraint": {
         "kind": "push_out",
@@ -5193,7 +5193,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": null,
       "rank_constraint": {
         "kind": "push_out",
@@ -5213,7 +5213,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": null,
       "rank_constraint": {
         "kind": "push_out",
@@ -5233,7 +5233,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": null,
       "rank_constraint": {
         "kind": "push_out",
@@ -5253,7 +5253,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": null,
       "rank_constraint": {
         "kind": "push_out",
@@ -5273,7 +5273,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": null,
       "rank_constraint": {
         "kind": "push_out",
@@ -5292,8 +5292,8 @@
     {
       "method": "lxr",
       "valid": true,
-      "edit_distance": 4,
-      "queries_used": 80,
+      "edit_distance": 3,
+      "queries_used": 36,
       "target_rec": null,
       "rank_constraint": {
         "kind": "push_out",
@@ -5313,7 +5313,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": null,
       "rank_constraint": {
         "kind": "push_out",
@@ -5333,7 +5333,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": null,
       "rank_constraint": {
         "kind": "push_out",
@@ -5353,7 +5353,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": null,
       "rank_constraint": {
         "kind": "push_out",
@@ -5373,7 +5373,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": null,
       "rank_constraint": {
         "kind": "push_out",
@@ -5393,7 +5393,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": null,
       "rank_constraint": {
         "kind": "push_out",
@@ -5413,7 +5413,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": null,
       "rank_constraint": {
         "kind": "push_out",
@@ -5433,7 +5433,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": null,
       "rank_constraint": {
         "kind": "push_out",
@@ -5453,7 +5453,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": null,
       "rank_constraint": {
         "kind": "push_out",
@@ -5473,7 +5473,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": null,
       "rank_constraint": {
         "kind": "push_out",
@@ -5491,9 +5491,9 @@
     },
     {
       "method": "lxr",
-      "valid": true,
-      "edit_distance": 4,
-      "queries_used": 80,
+      "valid": false,
+      "edit_distance": 5,
+      "queries_used": 60,
       "target_rec": null,
       "rank_constraint": {
         "kind": "push_out",
@@ -5513,7 +5513,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": null,
       "rank_constraint": {
         "kind": "push_out",
@@ -5533,7 +5533,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": null,
       "rank_constraint": {
         "kind": "push_out",
@@ -5553,7 +5553,7 @@
       "method": "lxr",
       "valid": true,
       "edit_distance": 4,
-      "queries_used": 80,
+      "queries_used": 48,
       "target_rec": null,
       "rank_constraint": {
         "kind": "push_out",
@@ -5573,7 +5573,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": null,
       "rank_constraint": {
         "kind": "push_out",
@@ -5593,7 +5593,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": null,
       "rank_constraint": {
         "kind": "push_out",
@@ -5613,7 +5613,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": null,
       "rank_constraint": {
         "kind": "push_out",
@@ -5633,7 +5633,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": null,
       "rank_constraint": {
         "kind": "push_out",
@@ -5653,7 +5653,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": null,
       "rank_constraint": {
         "kind": "push_out",
@@ -5673,7 +5673,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": null,
       "rank_constraint": {
         "kind": "push_out",
@@ -5693,7 +5693,7 @@
       "method": "lxr",
       "valid": true,
       "edit_distance": 3,
-      "queries_used": 60,
+      "queries_used": 36,
       "target_rec": null,
       "rank_constraint": {
         "kind": "push_out",
@@ -5713,7 +5713,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": null,
       "rank_constraint": {
         "kind": "push_out",
@@ -5733,7 +5733,7 @@
       "method": "lxr",
       "valid": true,
       "edit_distance": 4,
-      "queries_used": 80,
+      "queries_used": 48,
       "target_rec": null,
       "rank_constraint": {
         "kind": "push_out",
@@ -5753,7 +5753,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": null,
       "rank_constraint": {
         "kind": "push_out",
@@ -5773,7 +5773,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": null,
       "rank_constraint": {
         "kind": "push_out",
@@ -5793,7 +5793,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": null,
       "rank_constraint": {
         "kind": "push_out",
@@ -5813,7 +5813,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": null,
       "rank_constraint": {
         "kind": "push_out",
@@ -5833,7 +5833,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": null,
       "rank_constraint": {
         "kind": "push_out",
@@ -5853,7 +5853,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": null,
       "rank_constraint": {
         "kind": "push_out",
@@ -5873,7 +5873,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": null,
       "rank_constraint": {
         "kind": "push_out",
@@ -5891,9 +5891,9 @@
     },
     {
       "method": "lxr",
-      "valid": true,
-      "edit_distance": 2,
-      "queries_used": 40,
+      "valid": false,
+      "edit_distance": 5,
+      "queries_used": 60,
       "target_rec": null,
       "rank_constraint": {
         "kind": "push_out",
@@ -5911,9 +5911,9 @@
     },
     {
       "method": "lxr",
-      "valid": true,
+      "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": null,
       "rank_constraint": {
         "kind": "push_out",
@@ -5933,7 +5933,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": null,
       "rank_constraint": {
         "kind": "push_out",
@@ -5953,7 +5953,7 @@
       "method": "lxr",
       "valid": true,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": null,
       "rank_constraint": {
         "kind": "push_out",
@@ -5973,7 +5973,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": null,
       "rank_constraint": {
         "kind": "push_out",
@@ -5993,7 +5993,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": null,
       "rank_constraint": {
         "kind": "push_out",
@@ -6013,7 +6013,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": null,
       "rank_constraint": {
         "kind": "push_out",
@@ -6033,7 +6033,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": null,
       "rank_constraint": {
         "kind": "push_out",
@@ -6053,7 +6053,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": null,
       "rank_constraint": {
         "kind": "push_out",
@@ -6073,7 +6073,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": null,
       "rank_constraint": {
         "kind": "push_out",
@@ -6093,7 +6093,7 @@
       "method": "lxr",
       "valid": true,
       "edit_distance": 1,
-      "queries_used": 20,
+      "queries_used": 12,
       "target_rec": null,
       "rank_constraint": {
         "kind": "push_out",
@@ -6113,7 +6113,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": null,
       "rank_constraint": {
         "kind": "push_out",
@@ -6133,7 +6133,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": null,
       "rank_constraint": {
         "kind": "push_out",
@@ -6153,7 +6153,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": null,
       "rank_constraint": {
         "kind": "push_out",
@@ -6173,7 +6173,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": null,
       "rank_constraint": {
         "kind": "push_out",
@@ -6193,7 +6193,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": null,
       "rank_constraint": {
         "kind": "push_out",
@@ -6213,7 +6213,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": null,
       "rank_constraint": {
         "kind": "push_out",
@@ -6233,7 +6233,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": null,
       "rank_constraint": {
         "kind": "push_out",
@@ -6253,7 +6253,7 @@
       "method": "lxr",
       "valid": true,
       "edit_distance": 3,
-      "queries_used": 60,
+      "queries_used": 36,
       "target_rec": null,
       "rank_constraint": {
         "kind": "push_out",
@@ -6271,9 +6271,9 @@
     },
     {
       "method": "lxr",
-      "valid": true,
+      "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": null,
       "rank_constraint": {
         "kind": "push_out",
@@ -6293,7 +6293,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": null,
       "rank_constraint": {
         "kind": "push_out",
@@ -6312,8 +6312,8 @@
     {
       "method": "lxr",
       "valid": true,
-      "edit_distance": 3,
-      "queries_used": 60,
+      "edit_distance": 2,
+      "queries_used": 24,
       "target_rec": null,
       "rank_constraint": {
         "kind": "push_out",
@@ -6333,7 +6333,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": null,
       "rank_constraint": {
         "kind": "push_out",
@@ -6353,7 +6353,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": null,
       "rank_constraint": {
         "kind": "push_out",
@@ -6373,7 +6373,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": null,
       "rank_constraint": {
         "kind": "push_out",
@@ -6393,7 +6393,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": null,
       "rank_constraint": {
         "kind": "push_out",
@@ -6413,7 +6413,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": null,
       "rank_constraint": {
         "kind": "push_out",
@@ -6433,7 +6433,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": null,
       "rank_constraint": {
         "kind": "push_out",
@@ -6453,7 +6453,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": null,
       "rank_constraint": {
         "kind": "push_out",
@@ -6473,7 +6473,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": null,
       "rank_constraint": {
         "kind": "push_out",
@@ -6493,7 +6493,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": null,
       "rank_constraint": {
         "kind": "push_out",
@@ -6513,7 +6513,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": null,
       "rank_constraint": {
         "kind": "push_out",
@@ -6533,7 +6533,7 @@
       "method": "lxr",
       "valid": true,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": null,
       "rank_constraint": {
         "kind": "push_out",
@@ -6553,7 +6553,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": null,
       "rank_constraint": {
         "kind": "push_out",
@@ -6573,7 +6573,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": null,
       "rank_constraint": {
         "kind": "push_out",
@@ -6593,7 +6593,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": null,
       "rank_constraint": {
         "kind": "push_out",
@@ -6613,7 +6613,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": null,
       "rank_constraint": {
         "kind": "push_out",
@@ -6633,7 +6633,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": null,
       "rank_constraint": {
         "kind": "push_out",
@@ -6653,7 +6653,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": null,
       "rank_constraint": {
         "kind": "push_out",
@@ -6671,9 +6671,9 @@
     },
     {
       "method": "lxr",
-      "valid": true,
+      "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": null,
       "rank_constraint": {
         "kind": "push_out",
@@ -6693,7 +6693,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": null,
       "rank_constraint": {
         "kind": "push_out",
@@ -6713,7 +6713,7 @@
       "method": "lxr",
       "valid": true,
       "edit_distance": 4,
-      "queries_used": 80,
+      "queries_used": 48,
       "target_rec": null,
       "rank_constraint": {
         "kind": "push_out",
@@ -6733,7 +6733,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": null,
       "rank_constraint": {
         "kind": "push_out",
@@ -6753,7 +6753,7 @@
       "method": "lxr",
       "valid": true,
       "edit_distance": 2,
-      "queries_used": 40,
+      "queries_used": 24,
       "target_rec": null,
       "rank_constraint": {
         "kind": "push_out",
@@ -6773,7 +6773,7 @@
       "method": "lxr",
       "valid": true,
       "edit_distance": 4,
-      "queries_used": 80,
+      "queries_used": 48,
       "target_rec": null,
       "rank_constraint": {
         "kind": "push_out",
@@ -6793,7 +6793,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": null,
       "rank_constraint": {
         "kind": "push_out",
@@ -6813,7 +6813,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": null,
       "rank_constraint": {
         "kind": "push_out",
@@ -6833,7 +6833,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": null,
       "rank_constraint": {
         "kind": "push_out",
@@ -6853,7 +6853,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": null,
       "rank_constraint": {
         "kind": "push_out",
@@ -6873,7 +6873,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": null,
       "rank_constraint": {
         "kind": "push_out",
@@ -6893,7 +6893,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": null,
       "rank_constraint": {
         "kind": "push_out",
@@ -6913,7 +6913,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": null,
       "rank_constraint": {
         "kind": "push_out",
@@ -6933,7 +6933,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": null,
       "rank_constraint": {
         "kind": "push_out",
@@ -6953,7 +6953,7 @@
       "method": "lxr",
       "valid": true,
       "edit_distance": 4,
-      "queries_used": 80,
+      "queries_used": 48,
       "target_rec": null,
       "rank_constraint": {
         "kind": "push_out",
@@ -6973,7 +6973,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": null,
       "rank_constraint": {
         "kind": "push_out",
@@ -6993,7 +6993,7 @@
       "method": "lxr",
       "valid": true,
       "edit_distance": 4,
-      "queries_used": 80,
+      "queries_used": 48,
       "target_rec": null,
       "rank_constraint": {
         "kind": "push_out",
@@ -7013,7 +7013,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": null,
       "rank_constraint": {
         "kind": "push_out",
@@ -7033,7 +7033,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": null,
       "rank_constraint": {
         "kind": "push_out",
@@ -7051,9 +7051,9 @@
     },
     {
       "method": "lxr",
-      "valid": false,
-      "edit_distance": 5,
-      "queries_used": 100,
+      "valid": true,
+      "edit_distance": 2,
+      "queries_used": 24,
       "target_rec": null,
       "rank_constraint": {
         "kind": "push_out",
@@ -7072,7 +7072,7 @@
     {
       "method": "lxr",
       "valid": true,
-      "edit_distance": 3,
+      "edit_distance": 5,
       "queries_used": 60,
       "target_rec": null,
       "rank_constraint": {
@@ -7093,7 +7093,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": null,
       "rank_constraint": {
         "kind": "push_out",
@@ -7113,7 +7113,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": null,
       "rank_constraint": {
         "kind": "push_out",
@@ -7133,7 +7133,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": null,
       "rank_constraint": {
         "kind": "push_out",
@@ -7153,7 +7153,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": null,
       "rank_constraint": {
         "kind": "push_out",
@@ -7173,7 +7173,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": null,
       "rank_constraint": {
         "kind": "push_out",
@@ -7191,9 +7191,9 @@
     },
     {
       "method": "lxr",
-      "valid": true,
+      "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": null,
       "rank_constraint": {
         "kind": "push_out",
@@ -7213,7 +7213,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": null,
       "rank_constraint": {
         "kind": "push_out",
@@ -7233,7 +7233,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": null,
       "rank_constraint": {
         "kind": "push_out",
@@ -7253,7 +7253,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": null,
       "rank_constraint": {
         "kind": "push_out",
@@ -7273,7 +7273,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": null,
       "rank_constraint": {
         "kind": "push_out",
@@ -7293,7 +7293,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": null,
       "rank_constraint": {
         "kind": "push_out",
@@ -7313,7 +7313,7 @@
       "method": "lxr",
       "valid": true,
       "edit_distance": 1,
-      "queries_used": 20,
+      "queries_used": 12,
       "target_rec": null,
       "rank_constraint": {
         "kind": "push_out",
@@ -7333,7 +7333,7 @@
       "method": "lxr",
       "valid": true,
       "edit_distance": 4,
-      "queries_used": 80,
+      "queries_used": 48,
       "target_rec": null,
       "rank_constraint": {
         "kind": "push_out",
@@ -7352,8 +7352,8 @@
     {
       "method": "lxr",
       "valid": true,
-      "edit_distance": 4,
-      "queries_used": 80,
+      "edit_distance": 1,
+      "queries_used": 12,
       "target_rec": null,
       "rank_constraint": {
         "kind": "push_out",
@@ -7373,7 +7373,7 @@
       "method": "lxr",
       "valid": true,
       "edit_distance": 1,
-      "queries_used": 20,
+      "queries_used": 12,
       "target_rec": null,
       "rank_constraint": {
         "kind": "push_out",
@@ -7393,7 +7393,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": null,
       "rank_constraint": {
         "kind": "push_out",
@@ -7413,7 +7413,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": null,
       "rank_constraint": {
         "kind": "push_out",
@@ -7433,7 +7433,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": null,
       "rank_constraint": {
         "kind": "push_out",
@@ -7453,7 +7453,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": null,
       "rank_constraint": {
         "kind": "push_out",
@@ -7473,7 +7473,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": null,
       "rank_constraint": {
         "kind": "push_out",
@@ -7493,7 +7493,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": null,
       "rank_constraint": {
         "kind": "push_out",
@@ -7513,7 +7513,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": null,
       "rank_constraint": {
         "kind": "push_out",
@@ -7533,7 +7533,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": null,
       "rank_constraint": {
         "kind": "push_out",
@@ -7553,7 +7553,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": null,
       "rank_constraint": {
         "kind": "push_out",
@@ -7573,7 +7573,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": null,
       "rank_constraint": {
         "kind": "push_out",
@@ -7593,7 +7593,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": null,
       "rank_constraint": {
         "kind": "push_out",
@@ -7613,7 +7613,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": null,
       "rank_constraint": {
         "kind": "push_out",
@@ -7633,7 +7633,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": null,
       "rank_constraint": {
         "kind": "push_out",
@@ -7653,7 +7653,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": null,
       "rank_constraint": {
         "kind": "push_out",
@@ -7673,7 +7673,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": null,
       "rank_constraint": {
         "kind": "push_out",
@@ -7693,7 +7693,7 @@
       "method": "lxr",
       "valid": true,
       "edit_distance": 2,
-      "queries_used": 40,
+      "queries_used": 24,
       "target_rec": null,
       "rank_constraint": {
         "kind": "push_out",
@@ -7713,7 +7713,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": null,
       "rank_constraint": {
         "kind": "push_out",
@@ -7733,7 +7733,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": null,
       "rank_constraint": {
         "kind": "push_out",
@@ -7753,7 +7753,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": null,
       "rank_constraint": {
         "kind": "push_out",
@@ -7773,7 +7773,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": null,
       "rank_constraint": {
         "kind": "push_out",
@@ -7793,7 +7793,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": null,
       "rank_constraint": {
         "kind": "push_out",
@@ -7811,9 +7811,9 @@
     },
     {
       "method": "lxr",
-      "valid": true,
-      "edit_distance": 2,
-      "queries_used": 40,
+      "valid": false,
+      "edit_distance": 5,
+      "queries_used": 60,
       "target_rec": null,
       "rank_constraint": {
         "kind": "push_out",
@@ -7833,7 +7833,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": null,
       "rank_constraint": {
         "kind": "push_out",
@@ -7853,7 +7853,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": null,
       "rank_constraint": {
         "kind": "push_out",
@@ -7873,7 +7873,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": null,
       "rank_constraint": {
         "kind": "push_out",
@@ -7893,7 +7893,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": null,
       "rank_constraint": {
         "kind": "push_out",
@@ -7913,7 +7913,7 @@
       "method": "lxr",
       "valid": true,
       "edit_distance": 4,
-      "queries_used": 80,
+      "queries_used": 48,
       "target_rec": null,
       "rank_constraint": {
         "kind": "push_out",
@@ -7933,7 +7933,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": null,
       "rank_constraint": {
         "kind": "push_out",
@@ -7953,7 +7953,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": null,
       "rank_constraint": {
         "kind": "push_out",
@@ -7973,7 +7973,7 @@
       "method": "lxr",
       "valid": true,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": null,
       "rank_constraint": {
         "kind": "push_out",
@@ -7993,7 +7993,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": null,
       "rank_constraint": {
         "kind": "push_out",
@@ -8013,7 +8013,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": null,
       "rank_constraint": {
         "kind": "push_out",
@@ -8033,7 +8033,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": null,
       "rank_constraint": {
         "kind": "push_out",
@@ -8053,7 +8053,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": null,
       "rank_constraint": {
         "kind": "push_out",
@@ -8073,7 +8073,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": null,
       "rank_constraint": {
         "kind": "push_out",
@@ -8093,7 +8093,7 @@
       "method": "lxr",
       "valid": true,
       "edit_distance": 3,
-      "queries_used": 60,
+      "queries_used": 36,
       "target_rec": null,
       "rank_constraint": {
         "kind": "push_out",
@@ -8113,7 +8113,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": null,
       "rank_constraint": {
         "kind": "push_out",
@@ -8133,7 +8133,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": null,
       "rank_constraint": {
         "kind": "push_out",
@@ -8153,7 +8153,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": null,
       "rank_constraint": {
         "kind": "push_out",
@@ -8171,9 +8171,9 @@
     },
     {
       "method": "lxr",
-      "valid": false,
-      "edit_distance": 5,
-      "queries_used": 100,
+      "valid": true,
+      "edit_distance": 4,
+      "queries_used": 48,
       "target_rec": null,
       "rank_constraint": {
         "kind": "push_out",
@@ -8193,7 +8193,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": null,
       "rank_constraint": {
         "kind": "push_out",
@@ -8213,7 +8213,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": null,
       "rank_constraint": {
         "kind": "push_out",
@@ -8233,7 +8233,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": null,
       "rank_constraint": {
         "kind": "push_out",
@@ -8253,7 +8253,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": null,
       "rank_constraint": {
         "kind": "push_out",
@@ -8273,7 +8273,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": null,
       "rank_constraint": {
         "kind": "push_out",
@@ -8293,7 +8293,7 @@
       "method": "lxr",
       "valid": true,
       "edit_distance": 2,
-      "queries_used": 40,
+      "queries_used": 24,
       "target_rec": null,
       "rank_constraint": {
         "kind": "push_out",
@@ -8313,7 +8313,7 @@
       "method": "lxr",
       "valid": true,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": null,
       "rank_constraint": {
         "kind": "push_out",
@@ -8333,7 +8333,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": null,
       "rank_constraint": {
         "kind": "push_out",
@@ -8353,7 +8353,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": null,
       "rank_constraint": {
         "kind": "push_out",
@@ -8373,7 +8373,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": null,
       "rank_constraint": {
         "kind": "push_out",
@@ -8393,7 +8393,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": null,
       "rank_constraint": {
         "kind": "push_out",
@@ -8411,9 +8411,9 @@
     },
     {
       "method": "lxr",
-      "valid": true,
+      "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": null,
       "rank_constraint": {
         "kind": "push_out",
@@ -8433,7 +8433,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": null,
       "rank_constraint": {
         "kind": "push_out",
@@ -8453,7 +8453,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": null,
       "rank_constraint": {
         "kind": "push_out",
@@ -8473,7 +8473,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": null,
       "rank_constraint": {
         "kind": "push_out",
@@ -8493,7 +8493,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": null,
       "rank_constraint": {
         "kind": "push_out",
@@ -8513,7 +8513,7 @@
       "method": "lxr",
       "valid": true,
       "edit_distance": 2,
-      "queries_used": 40,
+      "queries_used": 24,
       "target_rec": null,
       "rank_constraint": {
         "kind": "push_out",
@@ -8533,7 +8533,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": null,
       "rank_constraint": {
         "kind": "push_out",
@@ -8553,7 +8553,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": null,
       "rank_constraint": {
         "kind": "push_out",
@@ -8573,7 +8573,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": null,
       "rank_constraint": {
         "kind": "push_out",
@@ -8593,7 +8593,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": null,
       "rank_constraint": {
         "kind": "push_out",
@@ -8613,7 +8613,7 @@
       "method": "lxr",
       "valid": true,
       "edit_distance": 4,
-      "queries_used": 80,
+      "queries_used": 48,
       "target_rec": null,
       "rank_constraint": {
         "kind": "push_out",
@@ -8633,7 +8633,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": null,
       "rank_constraint": {
         "kind": "push_out",
@@ -8653,7 +8653,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": null,
       "rank_constraint": {
         "kind": "push_out",
@@ -8673,7 +8673,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": null,
       "rank_constraint": {
         "kind": "push_out",
@@ -8693,7 +8693,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": null,
       "rank_constraint": {
         "kind": "push_out",
@@ -8713,7 +8713,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": null,
       "rank_constraint": {
         "kind": "push_out",
@@ -8733,7 +8733,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": null,
       "rank_constraint": {
         "kind": "push_out",
@@ -8753,7 +8753,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": null,
       "rank_constraint": {
         "kind": "push_out",
@@ -8773,7 +8773,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": null,
       "rank_constraint": {
         "kind": "push_out",
@@ -8793,7 +8793,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": null,
       "rank_constraint": {
         "kind": "push_out",
@@ -8813,7 +8813,7 @@
       "method": "lxr",
       "valid": true,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": null,
       "rank_constraint": {
         "kind": "push_out",
@@ -8833,7 +8833,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": null,
       "rank_constraint": {
         "kind": "push_out",
@@ -8853,7 +8853,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": null,
       "rank_constraint": {
         "kind": "push_out",
@@ -8871,9 +8871,9 @@
     },
     {
       "method": "lxr",
-      "valid": true,
+      "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": null,
       "rank_constraint": {
         "kind": "push_out",
@@ -8893,7 +8893,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": null,
       "rank_constraint": {
         "kind": "push_out",
@@ -8913,7 +8913,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": null,
       "rank_constraint": {
         "kind": "push_out",
@@ -8933,7 +8933,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": null,
       "rank_constraint": {
         "kind": "push_out",
@@ -8953,7 +8953,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": null,
       "rank_constraint": {
         "kind": "push_out",
@@ -8973,7 +8973,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": null,
       "rank_constraint": {
         "kind": "push_out",
@@ -8993,7 +8993,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": null,
       "rank_constraint": {
         "kind": "push_out",
@@ -9011,9 +9011,9 @@
     },
     {
       "method": "lxr",
-      "valid": true,
-      "edit_distance": 4,
-      "queries_used": 80,
+      "valid": false,
+      "edit_distance": 5,
+      "queries_used": 60,
       "target_rec": null,
       "rank_constraint": {
         "kind": "push_out",
@@ -9033,7 +9033,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": null,
       "rank_constraint": {
         "kind": "push_out",
@@ -9053,7 +9053,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": null,
       "rank_constraint": {
         "kind": "push_out",
@@ -9073,7 +9073,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": null,
       "rank_constraint": {
         "kind": "push_out",
@@ -9093,7 +9093,7 @@
       "method": "lxr",
       "valid": true,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": null,
       "rank_constraint": {
         "kind": "push_out",
@@ -9113,7 +9113,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": null,
       "rank_constraint": {
         "kind": "push_out",
@@ -9133,7 +9133,7 @@
       "method": "lxr",
       "valid": true,
       "edit_distance": 2,
-      "queries_used": 40,
+      "queries_used": 24,
       "target_rec": null,
       "rank_constraint": {
         "kind": "push_out",
@@ -9153,7 +9153,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": null,
       "rank_constraint": {
         "kind": "push_out",
@@ -9173,7 +9173,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": null,
       "rank_constraint": {
         "kind": "push_out",
@@ -9193,7 +9193,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": null,
       "rank_constraint": {
         "kind": "push_out",
@@ -9213,7 +9213,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": null,
       "rank_constraint": {
         "kind": "push_out",
@@ -9233,7 +9233,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": null,
       "rank_constraint": {
         "kind": "push_out",
@@ -9253,7 +9253,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": null,
       "rank_constraint": {
         "kind": "push_out",
@@ -9273,7 +9273,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": null,
       "rank_constraint": {
         "kind": "push_out",
@@ -9293,7 +9293,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": null,
       "rank_constraint": {
         "kind": "push_out",
@@ -9313,7 +9313,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": null,
       "rank_constraint": {
         "kind": "push_out",
@@ -9333,7 +9333,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": null,
       "rank_constraint": {
         "kind": "push_out",
@@ -9353,7 +9353,7 @@
       "method": "lxr",
       "valid": true,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": null,
       "rank_constraint": {
         "kind": "push_out",
@@ -9373,7 +9373,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": null,
       "rank_constraint": {
         "kind": "push_out",
@@ -9391,9 +9391,9 @@
     },
     {
       "method": "lxr",
-      "valid": true,
-      "edit_distance": 2,
-      "queries_used": 40,
+      "valid": false,
+      "edit_distance": 5,
+      "queries_used": 60,
       "target_rec": null,
       "rank_constraint": {
         "kind": "push_out",
@@ -9413,7 +9413,7 @@
       "method": "lxr",
       "valid": true,
       "edit_distance": 2,
-      "queries_used": 40,
+      "queries_used": 24,
       "target_rec": null,
       "rank_constraint": {
         "kind": "push_out",
@@ -9433,7 +9433,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": null,
       "rank_constraint": {
         "kind": "push_out",
@@ -9453,7 +9453,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": null,
       "rank_constraint": {
         "kind": "push_out",
@@ -9473,7 +9473,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": null,
       "rank_constraint": {
         "kind": "push_out",
@@ -9493,7 +9493,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": null,
       "rank_constraint": {
         "kind": "push_out",
@@ -9513,7 +9513,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": null,
       "rank_constraint": {
         "kind": "push_out",
@@ -9533,7 +9533,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": null,
       "rank_constraint": {
         "kind": "push_out",
@@ -9553,7 +9553,7 @@
       "method": "lxr",
       "valid": true,
       "edit_distance": 4,
-      "queries_used": 80,
+      "queries_used": 48,
       "target_rec": null,
       "rank_constraint": {
         "kind": "push_out",
@@ -9573,7 +9573,7 @@
       "method": "lxr",
       "valid": true,
       "edit_distance": 2,
-      "queries_used": 40,
+      "queries_used": 24,
       "target_rec": null,
       "rank_constraint": {
         "kind": "push_out",
@@ -9593,7 +9593,7 @@
       "method": "lxr",
       "valid": true,
       "edit_distance": 4,
-      "queries_used": 80,
+      "queries_used": 48,
       "target_rec": null,
       "rank_constraint": {
         "kind": "push_out",
@@ -9613,7 +9613,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": null,
       "rank_constraint": {
         "kind": "push_out",
@@ -9633,7 +9633,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": null,
       "rank_constraint": {
         "kind": "push_out",
@@ -9653,7 +9653,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": null,
       "rank_constraint": {
         "kind": "push_out",
@@ -9673,7 +9673,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": null,
       "rank_constraint": {
         "kind": "push_out",
@@ -9691,9 +9691,9 @@
     },
     {
       "method": "lxr",
-      "valid": true,
+      "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": null,
       "rank_constraint": {
         "kind": "push_out",
@@ -9713,7 +9713,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": null,
       "rank_constraint": {
         "kind": "push_out",
@@ -9733,7 +9733,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": null,
       "rank_constraint": {
         "kind": "push_out",
@@ -9753,7 +9753,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": null,
       "rank_constraint": {
         "kind": "push_out",
@@ -9773,7 +9773,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": null,
       "rank_constraint": {
         "kind": "push_out",
@@ -9793,7 +9793,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": null,
       "rank_constraint": {
         "kind": "push_out",
@@ -9813,7 +9813,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": null,
       "rank_constraint": {
         "kind": "push_out",
@@ -9833,7 +9833,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": null,
       "rank_constraint": {
         "kind": "push_out",
@@ -9853,7 +9853,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": null,
       "rank_constraint": {
         "kind": "push_out",
@@ -9873,7 +9873,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": null,
       "rank_constraint": {
         "kind": "push_out",
@@ -9893,7 +9893,7 @@
       "method": "lxr",
       "valid": true,
       "edit_distance": 4,
-      "queries_used": 80,
+      "queries_used": 48,
       "target_rec": null,
       "rank_constraint": {
         "kind": "push_out",
@@ -9913,7 +9913,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": null,
       "rank_constraint": {
         "kind": "push_out",
@@ -9933,7 +9933,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": null,
       "rank_constraint": {
         "kind": "push_out",
@@ -9953,7 +9953,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": null,
       "rank_constraint": {
         "kind": "push_out",
@@ -9973,7 +9973,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": null,
       "rank_constraint": {
         "kind": "push_out",
@@ -9993,7 +9993,7 @@
       "method": "lxr",
       "valid": false,
       "edit_distance": 5,
-      "queries_used": 100,
+      "queries_used": 60,
       "target_rec": null,
       "rank_constraint": {
         "kind": "push_out",

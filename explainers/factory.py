@@ -118,6 +118,7 @@ def build_explainer(cfg, model, num_items: int):
             checkpoint_dir=str(_cfg_value(lxr_cfg, 'checkpoint_dir', './checkpoints')),
             dataset_name=str(cfg.data.dataset),
             hidden_size=int(_cfg_value(lxr_cfg, 'hidden_size', 64)), # The training code of the original repo states three values, 32, 64, 128. Based on trial one is chosen but we could not find the result, so we chose 64.
+            k_candidates=int(_cfg_value(lxr_cfg, 'k_candidates', 12)),
             eval_batch_size=int(_cfg_value(lxr_cfg, 'eval_batch_size', 256)), # The same here for the batch size as with the hidden size, the original repo states three values, 32, 64, 128, 256. Based on trial one is chosen but we could not find the result, so we chose 256.
             max_edits=max_edits,
             query_budget=query_budget,

@@ -9,9 +9,10 @@ used.
 
 from __future__ import annotations
 
-from typing import Any, Dict, List, Optional, Tuple
+from typing import Any, Dict, List, Optional, Set, Tuple
 
 import torch
+import torch.nn.functional as F
 
 from .base import BaseExplainer, RankConstraint, hamming_distance
 from .lxr_model import (
@@ -41,6 +42,7 @@ class LXRExplainer(BaseExplainer):
         checkpoint_dir: str = "./checkpoints",
         dataset_name: Optional[str] = None,
         hidden_size: int = 64,
+        k_candidates: int = 12,
         eval_batch_size: int = 256,
         explainer_model: Optional[Explainer] = None,
     ):
@@ -52,7 +54,10 @@ class LXRExplainer(BaseExplainer):
             device=device,
         )
 
+        self.k_candidates = max(1, int(k_candidates))
         self.eval_batch_size = max(1, int(eval_batch_size))
+        self._emb_norm: Optional[torch.Tensor] = None
+        self._emb_norm_device: Optional[str] = None
 
         # The explainer needs to be trained separately, and the checkpoint
         # path must be provided.
@@ -123,28 +128,92 @@ class LXRExplainer(BaseExplainer):
         non_pad = (seq_tensor[0] > 0) & (seq_tensor[0] <= self.num_items)
         return pos_masks.masked_fill(~non_pad, 0.0)
 
+    def _ensure_similarity_index(self) -> None:
+        """Cache L2-normalized item embeddings (1..num_items) like TRACE."""
+        device_key = str(self.device)
+        if self._emb_norm is not None and self._emb_norm_device == device_key:
+            return
+        with torch.no_grad():
+            emb = self.model.item_emb.weight[1 : self.num_items + 1]
+            self._emb_norm = F.normalize(emb.float(), dim=-1)
+            self._emb_norm_device = device_key
+
+    def _cosine_candidates(
+        self,
+        target_item: int,
+        k: int,
+        most_similar: bool,
+        exclude_items: Set[int],
+    ) -> List[int]:
+        """
+        Return up to k valid item IDs ordered by cosine similarity to target_item:
+        most similar first (bring-in) or least similar first (push-out).
+        """
+        if k <= 0 or not (1 <= target_item <= self.num_items):
+            return []
+
+        self._ensure_similarity_index()
+        assert self._emb_norm is not None
+
+        sim = (self._emb_norm @ self._emb_norm[target_item - 1]).clone()
+        exclude_indices = sorted(
+            {item - 1 for item in exclude_items if 1 <= item <= self.num_items}
+        )
+        if exclude_indices:
+            mask_val = -float("inf") if most_similar else float("inf")
+            idx_tensor = torch.tensor(
+                exclude_indices, dtype=torch.long, device=sim.device
+            )
+            sim[idx_tensor] = mask_val
+
+        num_valid = self.num_items - len(exclude_indices)
+        if num_valid <= 0:
+            return []
+
+        k_eff = min(k, num_valid)
+        _, top_idx = sim.topk(k_eff, largest=most_similar)
+        return [int(i) + 1 for i in top_idx.tolist()]
+
     def _best_candidate(
         self,
         seq: List[int],
         pos: int,
-        items: List[int],
         constraint: RankConstraint,
+        exclude_items: Set[int],
+        k: Optional[int] = None,
     ) -> Tuple[Optional[int], Optional[torch.Tensor]]:
         """
         arguments:
-            seq: the original sequence
+            seq: the current working sequence
             pos: the position to replace
-            items: the candidate items to try at pos
             constraint: the rank constraint to satisfy
+            exclude_items: item IDs to exclude from candidate retrieval
+            k: number of candidate items to retrieve and evaluate (defaults to self.k_candidates)
 
         returns:
             best_item: the item that produces the best score at pos
             best_scores: the scores produced by best_item at pos
 
-        This function evaluates the candidate items at the specified position in
-        the sequence, and returns the item that produces the best score according
-        to the rank constraint.
+        Retrieves up to k candidate items using cosine similarity in the
+        recommender's item-embedding space (most similar to the target for
+        bring-in, least similar for push-out), evaluates them at pos, and
+        returns the candidate that best advances the rank constraint.
         """
+        num_candidates = self.k_candidates if k is None else int(k)
+        limit = min(num_candidates, self.budget_remaining())
+        if limit <= 0:
+            return None, None
+
+        most_similar = constraint.kind == "bring_in"
+        items = self._cosine_candidates(
+            target_item=constraint.item,
+            k=limit,
+            most_similar=most_similar,
+            exclude_items=exclude_items,
+        )
+        if not items:
+            return None, None
+
         best_item, best_scores, best_key = None, None, None
         base = torch.tensor(seq, dtype=torch.long, device=self.device)
 
@@ -242,29 +311,39 @@ class LXRExplainer(BaseExplainer):
         # sequence, stopping if we run out of black-box query budget.
         s = list(original_seq)
         is_valid = False
+        excluded: Set[int] = (
+            {item for item in original_seq if item != 0}
+            | {constraint.item}
+            | set(self.forbidden_items)
+        )
 
         for p in ordered_positions[: self.max_edits]:
-            budget = self.budget_remaining()
-            if budget <= 0:
+            if self.budget_remaining() <= 0:
                 break
 
-            valid_items = [
-                j
-                for j in candidate_items.get(p, [])
-                if j != 0 and j != s[p] and j not in self.forbidden_items
-            ][:budget]
-            if not valid_items:
-                continue
-
-            # Query the recommender with all valid replacements at position p
-            # and greedily commit the best candidate to the working sequence.
+            # Retrieve top-k cosine-similar (bring-in) or least-similar (push-out)
+            # candidates and greedily commit the best replacement at position p.
             best_item, best_scores = self._best_candidate(
-                s, p, valid_items, constraint
+                s,
+                p,
+                constraint,
+                k=self.k_candidates,
+                exclude_items=excluded,
             )
-            if best_item is None:
+            if best_item is None or best_scores is None:
                 continue
 
             s[p] = best_item
+            excluded.add(best_item)
+            if self.forbid_constraint_items and constraint.kind == "bring_in":
+                above = (
+                    (best_scores > best_scores[constraint.item])
+                    .nonzero()
+                    .flatten()
+                    .tolist()
+                )
+                excluded.update(above)
+
             # Check whether the edit satisfies the rank constraint and stop early
             # if so.
             is_valid = constraint.is_satisfied(best_scores)

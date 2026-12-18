@@ -259,4 +259,5 @@ lxr:
   epochs: 40
   lr_decay_step: 15
   lr_decay_gamma: 0.1
+  k_candidates: 12           # top-k most (bring-in) or least (push-out) cosine-similar candidate items per position
   eval_batch_size: 256
