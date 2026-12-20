@@ -78,8 +78,8 @@ def axis_limits(values, metric):
 
 def draw(data, version, path, show_before=False):
     plt.rcParams["font.family"] = "serif"
-    plt.rcParams["font.size"] = 7
-    fig, axes = plt.subplots(2, 3, figsize=(7.1, 7.4), gridspec_kw={"width_ratios": [1.0, 1.15, 1.0]})
+    plt.rcParams["font.size"] = 6.5
+    fig, axes = plt.subplots(2, 3, figsize=(7.1, 5.3), gridspec_kw={"width_ratios": [1.0, 1.15, 1.0]})
     labels = [f"{MODEL_LABELS[m]} / {DATASET_LABELS[d]}" for m in MODELS for d in DATASETS]
     for row, (task, title) in enumerate(TASKS.items()):
         for col, (metric, xlabel) in enumerate(METRICS):
@@ -95,17 +95,17 @@ def draw(data, version, path, show_before=False):
                     if abs(before - pts["TRACE"]) > 1e-9:
                         ax.plot([before, pts["TRACE"]], [y, y], color=METHOD_COLOR["TRACE"],
                                 linewidth=0.8, linestyle=(0, (2, 1.5)), zorder=1.5)
-                    ax.scatter(before, y, s=20, facecolor="white", edgecolor=METHOD_COLOR["TRACE"],
+                    ax.scatter(before, y, s=14, facecolor="white", edgecolor=METHOD_COLOR["TRACE"],
                                linewidth=0.9, zorder=1.6)
                 for meth in METHODS:
-                    ax.scatter(pts[meth], y, s=24 if meth == "TRACE" else 19, color=METHOD_COLOR[meth],
+                    ax.scatter(pts[meth], y, s=17 if meth == "TRACE" else 13, color=METHOD_COLOR[meth],
                                edgecolor="black", linewidth=0.4, zorder=2)
             ax.set_yticks(range(len(labels)))
             ax.set_yticklabels(labels if col == 0 else [])
             ax.invert_yaxis()
             ax.grid(True, axis="x", linestyle="--", alpha=0.3)
             ax.set_axisbelow(True)
-            ax.set_title(f"{title} / {xlabel.split(' (')[0]}", fontsize=7.5)
+            ax.set_title(f"{title} / {xlabel.split(' (')[0]}", fontsize=7, pad=3)
             if metric == "queries":
                 ax.set_xscale("log")
                 (lo, hi), ticks = axis_limits(allv, metric)
