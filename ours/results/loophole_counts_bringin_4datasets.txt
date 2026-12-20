@@ -1,0 +1,37 @@
+device cuda
+beauty   bert4rec TRACE          solved 1236   hid: 676/1236 (55%)
+beauty   bert4rec GECE           solved 1189   hid: 1/1189 (0%)
+beauty   bert4rec Greedy         solved 985    hid: no saved histories
+beauty   gru4rec  TRACE          solved 1333   hid: 679/1333 (51%)
+beauty   gru4rec  GECE           solved 1122   hid: 0/1122 (0%)
+beauty   gru4rec  Greedy         solved 1040   hid: no saved histories
+beauty   sasrec   TRACE          solved 1266   hid: 501/1266 (40%)
+beauty   sasrec   GECE           solved 1001   hid: 6/1001 (1%)
+beauty   sasrec   Greedy         solved 766    hid: no saved histories
+ml-1m    bert4rec TRACE          solved 1209   hid: 736/1209 (61%)
+ml-1m    bert4rec GECE           solved 349    hid: 4/349 (1%)
+ml-1m    bert4rec Greedy         solved 675    hid: no saved histories
+ml-1m    gru4rec  TRACE          solved 1417   hid: 792/1417 (56%)
+ml-1m    gru4rec  GECE           solved 727    hid: 6/727 (1%)
+ml-1m    gru4rec  Greedy         solved 1295   hid: no saved histories
+ml-1m    sasrec   TRACE          solved 1346   hid: 702/1346 (52%)
+ml-1m    sasrec   GECE           solved 391    hid: 4/391 (1%)
+ml-1m    sasrec   Greedy         solved 900    hid: no saved histories
+sports   bert4rec TRACE          solved 1192   hid: 525/1192 (44%)
+sports   bert4rec GECE           solved 1217   hid: 4/1217 (0%)
+sports   bert4rec Greedy         solved 828    hid: no saved histories
+sports   gru4rec  TRACE          solved 1265   hid: 685/1265 (54%)
+sports   gru4rec  GECE           solved 1090   hid: 2/1090 (0%)
+sports   gru4rec  Greedy         solved 958    hid: no saved histories
+sports   sasrec   TRACE          solved 1093   hid: 552/1093 (51%)
+sports   sasrec   GECE           solved 846    hid: 2/846 (0%)
+sports   sasrec   Greedy         solved 665    hid: no saved histories
+steam    bert4rec TRACE          solved 853    hid: 456/853 (53%)
+steam    bert4rec GECE           solved 784    hid: 2/784 (0%)
+steam    bert4rec Greedy         solved 657    hid: no saved histories
+steam    gru4rec  TRACE          solved 1397   hid: 678/1397 (49%)
+steam    gru4rec  GECE           solved 1322   hid: 2/1322 (0%)
+steam    gru4rec  Greedy         solved 1178   hid: no saved histories
+steam    sasrec   TRACE          solved 1347   hid: 602/1347 (45%)
+steam    sasrec   GECE           solved 1184   hid: 2/1184 (0%)
+steam    sasrec   Greedy         solved 967    hid: no saved histories
