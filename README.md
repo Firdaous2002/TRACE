@@ -58,6 +58,9 @@ together with the 15 trained LXR checkpoints (unzip them into `checkpoints/`).
 | Fair GECE, ML-100K bring-in, fix on: A original, B 100 generations, C cache, D replace-only, E cache + replace-only, T TRACE reference | `runs_rokshana.csv`, `experiment = gece_*` | `ours/jobs/run_chunk.sh` with `list_gece_AB.txt`, `list_gece_CE.txt`, `list_gece_D.txt`, `list_trace_ml100k.txt` (writes `results_gece/`) |
 | ΔNLL with other TRACE candidate strategies (`hybrid`; `pacer_lite` without the pool) | `runs_rokshana.csv`, `experiment = dnll_*` | `ours/jobs/run_chunk.sh ours/jobs/list_dnll.txt ...` (writes `results_dnll/`) |
 
+Figures: `python ours/analysis/make_figures.py` redraws the paper's main results figure from our runs, once with
+the original code and once with the correction (`ours/figures/`).
+
 Readable tables from the per-run files: `python ours/analysis/summarize.py <folder>` (any folder),
 `summarize_e1.py` (ML-100K original vs paper), `summarize_e2.py` (original vs fix), `significance.py`
 (how often TRACE solves a user the other method does not, McNemar), `check_fix.py` (fix test),

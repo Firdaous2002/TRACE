@@ -15,6 +15,7 @@ Saved outputs (cards, labels, LLM answers, all scores) are in [`ours/results/cas
 | `judge.py` | `build`: LLM prompts (4 per case). `score`: TRACE vs Greedy per judge and agreement with the annotators |
 | `run_judge_llm.py` | Runs an open LLM (greedy decoding) on the prompts; job script: `ours/jobs/judge_llm.sh` |
 | `popularity_check.py` | Do the judges rate well-known movies as more plausible? |
+| `human_stats.py` | Agreement between annotators (Krippendorff's alpha), majority verdicts with a sign test, paired test on plausibility (needs numpy, scipy, krippendorff) |
 
 All scripts are run from the repository root. Only `run_judge_llm.py` needs a GPU (and `transformers`);
 `plausibility_stats.py` needs pandas and numpy; the others use the Python standard library.
@@ -67,8 +68,7 @@ so each number can be read against chance. None of these uses the explained mode
 Each annotator copies `annotation_items.csv` and `annotation_cases.csv` into
 `case_study_out/humans/<name>/`, reads `cards.md` and fills them in alone (about an hour for 30 cases).
 Plausibility anchors: 1 = clearly out of character, 3 = could go either way, 5 = fits perfectly.
-In the saved outputs the three annotators (the authors) are anonymised as `annotator_1` to `annotator_3`;
-`annotator_2` labelled 10 of the 30 cases.
+In the saved outputs the three annotators (the authors) are anonymised as `annotator_1` to `annotator_3`.
 
 ## Step 3: LLM judge
 
@@ -95,25 +95,32 @@ python ours/case_study/popularity_check.py --dir case_study_out --humans case_st
 (Spearman per movie for plausibility). `trace_vs_greedy_<tag>.csv`: cases won per criterion and mean
 scores per method. `popularity_check.csv`: Spearman between plausibility scores and movie popularity.
 
+```bash
+python ours/case_study/human_stats.py --dir case_study_out     # writes human_stats.txt
+```
+
 ## Results (saved in `ours/results/case_study/`)
 
 | | TRACE | Greedy | Source |
 |---|---|---|---|
 | Automatic checks, 627 matched users: taste fit / co-occurrence lift / popularity gap | 0.41 / 2.14 / 26.8 | 0.36 / 2.00 / 44.2 | `plausibility_summary.csv`, CIs in `plausibility_stats.txt` |
 | Explanations that insert the same movie twice | 0% | 17.5% | `plausibility_stats.txt` |
-| Humans, majority overall (30 cases; 13 ties or splits) | 12 | 5 | `trace_vs_greedy_qwen2.5-14b.csv` |
-| Humans, mean plausibility 1-5 | 2.59 | 2.35 | same |
+| Humans, majority overall (30 cases; 6 ties or splits; sign test p = 0.15) | 16 | 8 | `human_stats.txt` |
+| Humans, majority relevance / simplicity | 14 / 17 | 6 / 5 | same |
+| Humans, mean plausibility 1-5 per case (Wilcoxon p = 0.017) | 2.68 | 2.26 | same |
 | Qwen2.5-14B overall (7 order flips = tie) | 22 | 1 | same |
 | Qwen2.5-14B mean plausibility 1-5 | 3.20 | 2.42 | same |
 | Qwen2.5-7B overall | all 30 verdicts flipped with the order | | `trace_vs_greedy_qwen2.5-7b.csv` |
 
-Agreement: 14B vs the human majority, kappa 0.23 / 0.35 / 0.34 (relevance / simplicity / overall), in the
-range of the annotators among themselves (0.18-0.69); per-movie plausibility Spearman 0.29 (7B: 0.11).
+Agreement: Krippendorff's alpha between the annotators 0.27 / 0.33 / 0.32 (relevance / simplicity / overall)
+and 0.03 for plausibility. The 14B judge vs the human majority: kappa 0.30 / 0.29 / 0.30, in the range of the
+annotators among themselves (pairwise 0.18-0.51); per-movie plausibility Spearman 0.34 (7B: 0.08).
 
 Popularity: TRACE inserts more popular movies than Greedy (popularity percentile 64 vs 44 over all matched
-users). The 14B judge rates popular movies as more plausible (Spearman 0.30, p = 0.004); the annotators on
-average much less (0.11, p = 0.27). LLM-human agreement barely changes when popularity is held fixed
-(0.29 -> 0.27). So part of the LLM's preference for TRACE may come from popularity.
+users). The 14B judge rates popular movies as more plausible (Spearman 0.30, p = 0.004), and so do the
+annotators on average, though less (0.21, p = 0.04; per annotator -0.03 to 0.39). LLM-human agreement barely
+changes when popularity is held fixed (0.34 -> 0.30). Part of the preference for TRACE may therefore come from
+popularity.
 
 ## Caveats
 

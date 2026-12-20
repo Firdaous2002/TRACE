@@ -1,0 +1,23 @@
+3 annotators, 30 cases
+
+Agreement between annotators (Krippendorff's alpha)
+  relevance     nominal   0.27
+  simplicity    nominal   0.33
+  overall       nominal   0.32
+  plausibility  interval  0.03  (96 movies)
+
+Per annotator: overall verdicts and mean plausibility
+  annotator_1: TRACE 15, Greedy 6, tie 9 | plausibility TRACE 3.41, Greedy 2.90
+  annotator_2: TRACE 18, Greedy 8, tie 4 | plausibility TRACE 2.89, Greedy 1.94
+  annotator_3: TRACE 16, Greedy 6, tie 8 | plausibility TRACE 1.73, Greedy 1.90
+
+Majority verdict (label chosen by at least two annotators, otherwise tie)
+  relevance   TRACE 14, Greedy 6, tie 10   sign test p = 0.115
+  simplicity  TRACE 17, Greedy 5, tie 8   sign test p = 0.017
+  overall     TRACE 16, Greedy 8, tie 6   sign test p = 0.152
+  overall: all annotators agree in 12 of 30 cases
+
+Plausibility per case (mean over annotators and inserted movies)
+  TRACE 2.68, Greedy 2.26; TRACE higher in 19, lower in 8 cases; Wilcoxon signed-rank p = 0.017
+  near (rank 2-10): TRACE 2.82, Greedy 2.09 (15 cases)
+  far (rank 11-50): TRACE 2.53, Greedy 2.42 (15 cases)
