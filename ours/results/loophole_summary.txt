@@ -1,0 +1,28 @@
+Bring-in, original code: valid TRACE explanations that only hide a competitor (post-hoc referee)
+  beauty   bert4rec    676 / 1236   54.7%
+  beauty   gru4rec     679 / 1333   50.9%
+  beauty   sasrec      501 / 1266   39.6%
+  ml-100k  bert4rec    452 / 609    74.2%
+  ml-100k  gru4rec     866 / 1255   69.0%
+  ml-100k  sasrec      728 / 1293   56.3%
+  ml-1m    bert4rec    736 / 1209   60.9%
+  ml-1m    gru4rec     792 / 1417   55.9%
+  ml-1m    sasrec      702 / 1346   52.2%
+  sports   bert4rec    525 / 1192   44.0%
+  sports   gru4rec     685 / 1265   54.2%
+  sports   sasrec      552 / 1093   50.5%
+  steam    bert4rec    456 / 853    53.5%
+  steam    gru4rec     678 / 1397   48.5%
+  steam    sasrec      602 / 1347   44.7%
+  per dataset:
+    beauty    1856 / 3835   48.4%
+    ml-100k   2046 / 3157   64.8%
+    ml-1m     2230 / 3972   56.1%
+    sports    1762 / 3550   49.6%
+    steam     1736 / 3597   48.3%
+  pooled over 15 settings: 9630 / 18111 = 53.2%
+  plain average of the settings: 53.9% (range 40-74%)
+  GECE for comparison: 0-4% per setting
+
+Push-out, original code: valid TRACE explanations that insert the item they should push out
+  15 settings: 22500 / 22500 = 100.0%

@@ -45,7 +45,7 @@ def load():
     """Mean over seeds per (version, task, model, dataset, method)."""
     original = (read(os.path.join(RESULTS, "runs_so_far.csv"), lambda r: True)
                 + read(os.path.join(RESULTS, "ml100k_runs.csv"), lambda r: r["folder"] == "e1"))
-    fixed = (read(os.path.join(RESULTS, "runs_rokshana.csv"), lambda r: r["experiment"] == "fix_grid")
+    fixed = (read(os.path.join(RESULTS, "runs_fix_extensions.csv"), lambda r: r["experiment"] == "fix_grid")
              + read(os.path.join(RESULTS, "ml100k_runs.csv"), lambda r: r["folder"] == "e2" and r["tag"] == "fixtrue"))
     out = {}
     for version, rows in (("original", original), ("fixed", fixed)):
