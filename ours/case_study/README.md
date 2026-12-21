@@ -93,7 +93,7 @@ python ours/case_study/popularity_check.py --dir case_study_out --humans case_st
 
 `agreement_<tag>.csv`: Cohen's kappa between annotators and between the LLM and the human majority
 (Spearman per movie for plausibility). `trace_vs_greedy_<tag>.csv`: cases won per criterion and mean
-scores per method. `popularity_check.csv`: Spearman between plausibility scores and movie popularity.
+scores per method. `popularity_check_<model>.csv`: Spearman between plausibility scores and movie popularity.
 
 ```bash
 python ours/case_study/human_stats.py --dir case_study_out     # writes human_stats.txt
@@ -110,7 +110,7 @@ python ours/case_study/human_stats.py --dir case_study_out     # writes human_st
 | Humans, mean plausibility 1-5 per case (Wilcoxon p = 0.017) | 2.68 | 2.26 | same |
 | Qwen2.5-14B overall (7 order flips = tie) | 22 | 1 | same |
 | Qwen2.5-14B mean plausibility 1-5 | 3.20 | 2.42 | same |
-| Qwen2.5-7B overall | all 30 verdicts flipped with the order | | `trace_vs_greedy_qwen2.5-7b.csv` |
+| Qwen2.5-7B overall | 0 | 0 | `trace_vs_greedy_qwen2.5-7b.csv`: it chose the explanation shown first in all 60 pairwise prompts, so every verdict changed with the order (30 ties) |
 
 Agreement: Krippendorff's alpha between the annotators 0.27 / 0.33 / 0.32 (relevance / simplicity / overall)
 and 0.03 for plausibility. The 14B judge vs the human majority: kappa 0.30 / 0.29 / 0.30, in the range of the

@@ -11,7 +11,7 @@ are that TRACE and Greedy insert, on the cards and over all matched users.
       --responses case_study_out/judge_responses_v2_qwen2.5-14b-instruct.jsonl \
       --humans case_study_out/humans --popular data/processed/ml-100k/popular_items.json
 
-Writes <dir>/popularity_check.csv. Python 3 standard library only.
+Writes <dir>/popularity_check_<model>.csv (the model is taken from the --responses file name). Python 3 standard library only.
 """
 import argparse, csv, json, os, random, re, sys
 from collections import defaultdict
@@ -139,7 +139,8 @@ def main():
         report.append(dict(judge=m, measure='mean popularity of inserted movies (cards)', n='', rho=cards_m, p=''))
         report.append(dict(judge=m, measure='mean popularity of inserted movies (all matched)', n=len(all_pop[m]), rho=all_m, p=''))
 
-    out = os.path.join(a.dir, 'popularity_check.csv')
+    model = os.path.basename(a.responses).replace('judge_responses_v2_', '').replace('-instruct', '').replace('.jsonl', '')
+    out = os.path.join(a.dir, f'popularity_check_{model}.csv')
     with open(out, 'w', newline='') as f:
         w = csv.DictWriter(f, fieldnames=['judge', 'measure', 'n', 'rho', 'p'])
         w.writeheader()
