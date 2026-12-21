@@ -1,7 +1,7 @@
 """ Generate 2x3 connected-scatter figures from extension CSV results.
 Mirrors the layout and styling of generate_figures.py
 
-Reads the resul at 'results/runs_rokshana.csv', 'results/lxr_runs.csv', and
+Reads the resul at 'results/runs_fix_extensions.csv', 'results/lxr_runs.csv', and
 'results/baseline_random_results.csv' (one file per method x combo x task) and produces the single figure the paper uses:
 
     figures/fig_trace_lxr_heuristic_random_combined.{pdf,png}
@@ -77,7 +77,7 @@ def _load_results(results_dir: Path) -> Dict[str, Any]:
     """Load CSV results and calculate mean metrics across seeds."""
 
     files = [
-        ("runs_rokshana.csv", True),
+        ("runs_fix_extensions.csv", True),
         ("lxr_runs.csv", False),
         ("baseline_random_results.csv", False),
     ]
